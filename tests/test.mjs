@@ -28,7 +28,7 @@ for(const[w,h]of sizes)if(M==w)for(const l of['ru','ky','en']){
  await p.click('[data-a=menu]');await sh('menu');await c.close()}
 // главный путь, с анимацией
 for(const[w,h]of[[1440,900],[390,844]])if(M=='path'+w){const c=await b.newContext({viewport:{width:w,height:h}});const p=await c.newPage();p.on('pageerror',e=>ok(0,'JS '+e));let ext=0;p.on('request',r=>{if(!/^(file|data|blob):/.test(r.url()))ext++});
- await p.goto(url);await p.waitForTimeout(300);await p.screenshot({path:`tests/shots/live-${w}.png`});const tx=()=>p.locator('#app').innerText();const w8=()=>p.waitForTimeout(950);
+ await p.goto(url);await p.waitForTimeout(300);await p.screenshot({path:`tests/shots/live-${w}.png`});const tx=()=>p.locator('#app').innerText();const w8=()=>p.waitForTimeout(1350);
  ok(await p.locator('.k').first().evaluate(e=>getComputedStyle(e).opacity)==='1','первый кадр кыргызский');
  const hh=await p.locator('.hello').boundingBox();
  await p.waitForTimeout(4200);ok(await p.locator('.r').first().evaluate(e=>+getComputedStyle(e).opacity)>.9,'русский в середине цикла');await p.waitForTimeout(3000);ok(await p.locator('.e').first().evaluate(e=>+getComputedStyle(e).opacity)>.9,'английский в цикле');await p.waitForTimeout(2300);ok(await p.locator('.k').first().evaluate(e=>+getComputedStyle(e).opacity)>.9,'возврат к кыргызскому');
@@ -50,6 +50,17 @@ for(const[w,h]of[[1440,900],[390,844]])if(M=='path'+w){const c=await b.newContex
  await p.click('[data-a="start:en"]');await w8();await p.click('[data-a=demo]');await w8();ok(/Needs attention\s*2/.test(await tx())&&await p.locator('.hint').count()===1,'после сброса снова два дела, английский');
  ok(!/[а-яё]/i.test(await tx()),'нет кириллицы в английской версии');ok(ext===0,'нет внешних запросов');
  await c.close()}
+// полёт знака и надписи: с переходами браузера и без них
+if(M=='fly')for(const[w,h]of[[1440,900],[390,844]])for(const vt of[1,0]){const c=await b.newContext({viewport:{width:w,height:h}});const p=await c.newPage();p.on('pageerror',e=>ok(0,'JS '+e));
+ if(!vt)await p.addInitScript(()=>{Document.prototype.startViewTransition=undefined});
+ await p.goto(url);await p.waitForTimeout(200);
+ const res=await p.evaluate(async()=>{const r=k=>{const x=document.querySelector(k).getBoundingClientRect();return[x.x,x.y,x.width,x.height]};const from=[r('.mark'),r('.word')];
+  document.querySelector('[data-a="start:ru"]').click();await new Promise(r=>setTimeout(r,120));document.getAnimations().forEach(a=>a.pause());return{from,to:[r('.mark'),r('.word')],n:document.getAnimations().length}});
+ if(vt)for(const i of[0,1])ok(Math.abs(res.from[i][2]/res.from[i][3]-res.to[i][2]/res.to[i][3])<.06,'пропорции не искажаются '+i+' '+w+' '+JSON.stringify([res.from[i],res.to[i]]));
+ ok(res.n>(vt?6:1),'анимация идёт '+res.n);
+ for(const t of[0,250,450,600,800,1200]){await p.evaluate(t=>document.getAnimations().forEach(a=>a.currentTime=Math.min(t,a.effect.getComputedTiming().endTime-.01)),t);await p.screenshot({path:`tests/shots/fly${vt}-${w}-${t}.png`})}
+ await p.evaluate(()=>document.getAnimations().forEach(a=>a.finish()));await p.waitForTimeout(200);ok(await p.locator('.hero').isVisible(),'экран открыт');
+ await p.goBack();await p.waitForTimeout(1500);ok(await p.locator('.welcome').count()===1,'обратный полёт');await c.close()}
 // клавиатура
 if(M=='keys'){const c=await b.newContext({viewport:{width:1440,height:900},reducedMotion:'reduce'});const p=await c.newPage();await p.goto(url);const k=x=>p.keyboard.press(x);
  await k('Tab');await k('Tab');ok(await p.evaluate(()=>document.activeElement.dataset.a)==='start:ru','Tab до русского');ok(await p.evaluate(()=>getComputedStyle(document.activeElement).outlineStyle)==='solid','фокус виден');ok(await p.locator('.replay').isHidden(),'спокойный режим: повтор скрыт');

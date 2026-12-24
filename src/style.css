@@ -9,6 +9,7 @@ h1,h2,h3{line-height:1.18;font-weight:700;text-wrap:balance}
 h1:focus,[tabindex="-1"]:focus{outline:0}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:start;cursor:pointer;min-height:44px;-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:3px solid var(--green)!important;outline-offset:3px;border-radius:12px}
+h1:focus-visible,h2:focus-visible{outline:0!important}
 svg{display:block;flex:none}
 .i{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
 .n{white-space:nowrap}
@@ -58,9 +59,11 @@ svg{display:block;flex:none}
 @media(max-height:800px) and (min-width:700px){.hello{font-size:42px}.mark{width:52px;height:46px;margin-bottom:22px}}
 
 /* 2. Знакомство */
-.top{background:#fff}
+.top{background:#fff;position:relative;z-index:3}
 .top .wrap{display:flex;align-items:center;gap:clamp(18px,3vw,44px);min-height:76px}
-.brand{font-size:27px;font-weight:700;letter-spacing:-.01em;margin-right:auto}
+.brand{display:inline-flex;align-items:center;gap:13px;margin-right:auto}
+.brand .mark{width:34px;height:30px;margin:0}.brand .word{margin:0 0 0 -.32em;font-size:17px;white-space:nowrap}
+.top .short{display:none}
 .top button{white-space:nowrap}
 .top .lang{display:inline-flex;align-items:center;gap:6px;color:var(--soft)}
 .top .lang .i{width:18px;height:18px}
@@ -97,7 +100,7 @@ details p{padding:0 44px 22px 0;max-width:62ch}
  .faq{grid-template-columns:1fr}
 }
 @media(max-width:699px){
- .top .wrap{min-height:64px}.top .nav{display:none}.brand{font-size:23px}
+ .top .wrap{min-height:64px}.top .nav{display:none}.brand{gap:10px}.brand .mark{width:27px;height:24px}.brand .word{font-size:13px}
  .cta .btn{width:100%}.cta span{width:100%;text-align:center}
  .faq .card{padding:4px 20px}
 }
@@ -252,14 +255,29 @@ dialog.corner{margin:16px max(16px,calc((100vw - 1448px)/2 + var(--gut) - 20px))
  .goods{margin-bottom:8px}.goods h2{font-size:21px}
  .dlg{padding:16px 22px 22px}
 }
+@media(max-width:429px){.top .full{display:none}.top .short{display:inline}}
 @media(max-width:389px){
  .thumb{width:84px}.btn,.btn2{padding-inline:12px}.door{padding:14px 12px 0}.door .soft{font-size:14px}
  .dl .tot{gap:10px}.dl .tot dd{font-size:24px}.sheet .tot dd{font-size:28px}
  .sum{padding-inline:18px}table{font-size:14px}thead th{font-size:13px}th+th,td{padding-left:6px}.row{align-items:start}.row>.n{grid-column:2}.seg button{padding:8px 4px;font-size:15px}
- .row .n{font-size:15px}.two{grid-template-columns:1fr}.brand{font-size:21px}.top .wrap{gap:14px}
+ .row .n{font-size:15px}.two{grid-template-columns:1fr}.top .wrap{gap:10px}.brand{gap:8px}.brand .mark{width:25px;height:22px}.brand .word{font-size:11.5px}.top button{font-size:15px;flex:none}
  .langs{padding:0 20px}
 }
 /* Переходы между экранами */
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
-.dawn::view-transition-old(root),.dawn::view-transition-new(root){animation-duration:.8s}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-old(root),::view-transition-new(root){animation:none!important;transition:none!important}html{scroll-behavior:auto}.replay{display:none}}
+::view-transition{pointer-events:none}
+.dawn{--fly:1.05s;--ease:cubic-bezier(.32,.72,0,1)}
+.dawn .replay{view-transition-name:replay}
+.dawn .mark{view-transition-name:mark}.dawn .word{view-transition-name:word}
+.dawn .hello{view-transition-name:hello}.dawn .pick{view-transition-name:pick}.dawn .langs{view-transition-name:langs}
+.dawn .hero{view-transition-name:hero}
+.dawn::view-transition-group(mark),.dawn::view-transition-group(word){animation-duration:var(--fly);animation-delay:.12s;animation-fill-mode:both;animation-timing-function:cubic-bezier(.6,0,.08,1);z-index:2}
+.dawn::view-transition-old(mark),.dawn::view-transition-new(mark),.dawn::view-transition-old(word),.dawn::view-transition-new(word){animation-duration:.4s;animation-delay:.4s;height:100%;width:100%}
+.dawn::view-transition-old(root),.dawn::view-transition-new(root){animation-duration:.75s;animation-delay:.2s;animation-fill-mode:both;animation-timing-function:ease-in-out}
+.dawn::view-transition-old(hello),.dawn::view-transition-old(pick),.dawn::view-transition-old(langs),.dawn::view-transition-old(replay){animation:leave .28s cubic-bezier(.4,0,1,1) both}
+.dawn::view-transition-new(hello),.dawn::view-transition-new(pick),.dawn::view-transition-new(langs),.dawn::view-transition-new(replay){animation:arrive .7s .45s var(--ease) both}
+.dawn::view-transition-old(hero){animation:leave .28s cubic-bezier(.4,0,1,1) both}
+.dawn::view-transition-new(hero){animation:arrive .85s .36s var(--ease) both}
+@keyframes leave{to{opacity:0;transform:translateY(10px) scale(.985)}}
+@keyframes arrive{from{opacity:0;transform:translateY(44px) scale(.975)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}html{scroll-behavior:auto}.replay{display:none}}

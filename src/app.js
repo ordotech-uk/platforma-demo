@@ -30,6 +30,8 @@ const back=()=>`<button class="link back" data-a="back">${I('back')}${T.home}</b
 const page=(body,c='')=>`<div class="scr ${c}">${c==='morning'?`<svg class="sky" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">${WIDE}</svg>`:''}${bar()}<main class="wrap app">${body}</main></div>`;
 const buyRow=()=>row('go:deal','check',T.cups+', '+T.ml,`${T.s1}. ${S.approved?T.ok:T.needs}`,m(32400),S.approved?'':'o');
 
+/* Знак один и тот же на приветствии и в шапке, между ними он перелетает */
+const MARK=`<svg class="mark" viewBox="0 0 50 44" aria-hidden="true"><g transform="translate(7.500 .5) skewX(-10)"><rect width="42" height="12" rx="3" fill="#0F5046"/><rect y="15.500" width="32.300" height="12" rx="3" fill="#1F7361"/><rect y="31" width="13.400" height="12" rx="3" fill="#29806D"/></g></svg>`;
 /* Хребты для широкого экрана: приветствие и небо на главной */
 const WIDE=`<path fill="url(#g1)" d="M0 452L90 420 150 432 235 380 300 398 395 352 452 384 520 370 610 432 690 462 760 440 850 396 905 408 985 350 1040 372 1130 322 1190 356 1270 338 1360 384 1440 362V900H0z"/>
  <path fill="url(#g2)" d="M0 306L70 346 128 340 205 392 262 398 350 452 418 448 500 500 552 494 640 546 760 590 880 560 1010 510 1120 520 1240 462 1330 470 1440 420V900H0z"/>
@@ -39,15 +41,15 @@ const V={
 welcome:()=>`<main class="welcome play">
  <svg class="hills tall" viewBox="0 0 342 646" preserveAspectRatio="none" aria-hidden="true"><use href="#h1"/><use href="#h2"/><use href="#h3"/></svg>
  <svg class="hills wide" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">${WIDE}</svg>
- <svg class="mark" viewBox="0 0 50 44" aria-hidden="true"><g transform="translate(7.500 .5) skewX(-10)"><rect width="42" height="12" rx="3" fill="#0F5046"/><rect y="15.500" width="32.300" height="12" rx="3" fill="#1F7361"/><rect y="31" width="13.400" height="12" rx="3" fill="#29806D"/></g></svg>
+ ${MARK}
  <h1 class="hello swap" tabindex="-1"><span class="k" lang="ky">Кош келиңиздер</span><span class="r" lang="ru" aria-hidden="true">Добро пожаловать</span><span class="e" lang="en" aria-hidden="true">Welcome</span></h1>
  <p class="word">PLATFORMA</p><div class="gap"></div>
  <p class="pick swap"><span class="k" lang="ky">Тилди тандаңыз</span><span class="r" lang="ru" aria-hidden="true">Выберите язык</span><span class="e" lang="en" aria-hidden="true">Choose your language</span></p>
  <div class="langs">${['ky','ru','en'].map(l=>`<button lang="${l}" data-a="start:${l}">${TEXT[l].name}</button>`).join('')}</div>
  <button class="replay" lang="ky" data-a="replay">${I('again')}Саламдашууну кайталоо</button></main>`,
 
-intro:()=>`<header class="top"><div class="wrap"><span class="brand">Platforma</span><button class="nav" data-a="how">${T.how}</button>
- <button class="lang" id="langBtn" data-a="langs" aria-haspopup="dialog" aria-label="${T.lang}: ${T.name}">${T.name}${I('down')}</button><button class="in" id="loginBtn" data-a="login" aria-haspopup="dialog">${T.login}</button></div></header>
+intro:()=>`<header class="top"><div class="wrap"><span class="brand">${MARK}<span class="word">PLATFORMA</span></span><button class="nav" data-a="how">${T.how}</button>
+ <button class="lang" id="langBtn" data-a="langs" aria-haspopup="dialog" aria-label="${T.lang}: ${T.name}"><span class="full">${T.name}</span><span class="short">${T.code}</span>${I('down')}</button><button class="in" id="loginBtn" data-a="login" aria-haspopup="dialog">${T.login}</button></div></header>
  <main><section class="hero photo"><div class="pic photo" role="img" aria-label="${T.photo}"></div><div class="txt"><h1 tabindex="-1">${T.h1}</h1><p>${T.lead}</p>
  <div class="cta">${btn('demo',T.try)}<span>${T.tryNote}</span></div></div></section>
  <section class="wrap how" id="how">${[['shop',T.q1,T.a1()],['check',T.q2,T.a2()],['chart',T.q3,T.a3]].map(([i,h,p])=>`<div>${I(i)}<h2>${h}</h2><p class="soft">${p}</p></div>`).join('')}</section>
@@ -104,11 +106,22 @@ function draw(focus){
  if(focus)$(focus)?.focus({preventScroll:focus==='h1'});
 }
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
-function show(focus='h1',dawn=false){
+let shown='welcome';
+function show(focus='h1'){
+ /* Между приветствием и знакомством знак и надпись летят одним движением, в обе стороны */
+ const dawn=[shown,S.screen].sort().join()==='intro,welcome';shown=S.screen;
  const run=()=>{draw(focus);scrollTo({top:0,behavior:'instant'});count()};
- if(!document.startViewTransition||calm.matches)return run();
+ if(calm.matches)return run();
  document.documentElement.classList.toggle('dawn',dawn);
- const v=document.startViewTransition(run);v.ready.catch(()=>{});v.finished.catch(()=>{});
+ if(document.startViewTransition){
+  const v=document.startViewTransition(run);v.ready.catch(()=>{});v.finished.catch(()=>{});return;
+ }
+ /* Браузеры без View Transitions: то же движение от старого места к новому */
+ const box=()=>['.mark','.word'].map(k=>$(k)?.getBoundingClientRect()),old=dawn?box():[];
+ run();
+ if(dawn)box().forEach((n,i)=>{const o=old[i];if(!o||!n)return;
+  $(['.mark','.word'][i]).animate([{transformOrigin:'0 0',transform:`translate(${o.x-n.x}px,${o.y-n.y}px) scale(${o.width/n.width})`},{transformOrigin:'0 0',transform:'none'}],{duration:1050,easing:'cubic-bezier(.6,0,.08,1)'})});
+ app.animate([{opacity:dawn?.4:0},{opacity:1}],{duration:dawn?600:250});
 }
 /* Сумма продаж один раз «набегает» при первом входе на главную */
 function count(){
@@ -117,9 +130,9 @@ function count(){
   el.textContent=num(Math.round(end*(.6+.4*k)/1000)*1000);if(p<1)requestAnimationFrame(step)};
  requestAnimationFrame(step);
 }
-function go(screen,opt={}){
+function go(screen){
  S.screen=screen;try{history.pushState({screen},'')}catch{}
- show('h1',opt.dawn);
+ show();
 }
 addEventListener('popstate',e=>{
  if(dlg.open)dlg.close();
@@ -136,7 +149,7 @@ dlg.addEventListener('close',()=>{if(opener)document.getElementById(opener)?.foc
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 
 const A={
- start(l){S.lang=l;go('intro',{dawn:true})},
+ start(l){S.lang=l;go('intro')},
  replay(){const w=$('.welcome');w.classList.remove('play');void w.offsetWidth;w.classList.add('play')},
  how(){$('#how').scrollIntoView()},
  langs(){pop(head(T.lang)+langList(),true)},
