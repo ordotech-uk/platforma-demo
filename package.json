@@ -1,0 +1,12 @@
+{
+  "name": "platforma-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "sh tests/run.sh"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
