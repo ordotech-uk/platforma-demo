@@ -126,3 +126,6 @@ opOut|Вошло в обновление.|Жаңыртууга кирди.|Inclu
 dm_delivT|25 декабря: поставщик отгрузил 6 000 штук по накладной. Вы смотрите как кладовщик|25-декабрь: жеткирүүчү жүк кагазы менен 6 000 даана жөнөттү. Сиз кампачы катары көрүп жатасыз|25 December: the supplier shipped 6,000 with a waybill. You are viewing as the warehouse keeper
 reset|Начать заново|Кайра баштоо|Start over
 resetX|Сотрутся только вымышленные данные этого демо в этом браузере.|Ушул браузердеги демонун ойдон чыгарылган маалыматы гана өчүрүлөт.|Only this demo's fictional data in this browser will be erased.
+dm_x|Работает только в этой презентации: посмотрите, что видит каждый участник сделки.|Бул презентацияда гана иштейт: бүтүмдүн ар бир катышуучусу эмнени көрөрүн байкаңыз.|Works only in this presentation: see what each person in a deal sees.
+dm_who|Посмотреть глазами других|Башкалардын көзү менен көрүү|View as someone else
+dm_others|Другая сторона и оператор|Экинчи тарап жана оператор|The other side and the operator

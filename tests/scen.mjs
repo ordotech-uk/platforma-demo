@@ -161,6 +161,7 @@ async s11(){ // кнопки «Демо» нет, сделка проходит�
  ok(!await p.locator('#demoBtn,[data-a="demo"]').count(),'нет кнопки «Демо»');
  await go('order','o204');await c('ordOk:o204');await c('as:u_bpak');await has('Вы смотрите как');await c('ship:o204');ok((await O('o204')).ev.length===1,'отгружено');
  await c('as:ivan');await has('Ала-Тоо Трейд');ok(!await p.locator('[data-a="ship:o204"]').count(),'покупатель не отгружает');
+ for(const[u,x]of[['gulnara','Гүлнара'],['u_bakyt','Бакыт'],['oper','Оператор']]){await A(p,'as','ivan');await go('account');if(u[1]==='_'||u==='oper')await p.locator('details summary',{hasText:'Другая сторона'}).click();await c('as:'+u);ok(await E(()=>__p.S.actor)===u,'из профиля глазами '+x)}await A(p,'as','ivan');
  await A(p,'menu');await c('sheet:reset');await c('reset');ok((await O('o204')).ev.length===0,'исходные данные вернулись');await has('Кош келиңиздер');
 }
 };

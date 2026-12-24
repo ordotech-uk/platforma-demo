@@ -6,9 +6,12 @@ Object.assign(A,{noteAll(){for(const n of myNotes())if(!n.read.includes(S.actor)
 
 /* Личный аккаунт */
 const myComps=()=>DB.members.filter(x=>x.user===S.actor&&x.st==='ok').map(x=>x.company);
+/* Просмотр от лица других участников: доступен только в этой презентации */
+const whoRow=u=>{const m=DB.members.find(x=>x.user===u&&x.company===DEMO_USERS[u]);return row('as:'+u,avatar(usr(u).name),tx(usr(u).name),u==='oper'?t('operator'):`${tx(roleOf(m,co(m.company)).name)}. ${u==='ermek'?ptName('ala2'):cn(m.company)}`,S.actor===u?I('tick'):I('next'))};
 V.account=()=>{const u=usr(S.actor);F('ac',{start:S.start});return shell(`${back()}<div class="hd"><div class="idn">${S.f.ava?.file?.url?`<img class="ava" src="${S.f.ava.file.url}" alt="">`:avatar(u.name)}<div><h1 class="title sm" tabindex="-1">${tx(u.name)}</h1><p class="soft">${me()?tx(roleOf(me(),my()).name):t('operator')}</p></div></div></div>
  ${sec(t('myComps'),list([...myComps().map(c=>row('comp:'+c,logo(co(c)),cn(c),tx(roleOf(DB.members.find(x=>x.user===S.actor&&x.company===c),co(c)).name),S.company===c?I('tick'):'')),row('addComp','plus',t('addComp'),t('addCompX'),I('next'))]))}
  ${sec(t('settings'),`<div class="card box form"><div class="fld"><label for="acS">${t('startSec')}</label><select id="acS" data-start>${NAV.map(([n])=>`<option value="${n}" ${S.start===n?'selected':''}>${t(n)}</option>`).join('')}</select></div><button class="sw" role="switch" aria-checked="${!S.noHints}" data-a="hintsSw"><span><b>${t('hints')}</b><small class="soft">${t('hintsX')}</small></span><i></i></button><p class="lab">${t('avaL')}</p>${(F('ava',{file:null}),pickFile('ava'))}</div>`)}
+ ${sec(t('dm_who'),`<p class="soft who-x">${t('dm_x')}</p>${list(['ivan','aibek','daniyar','gulnara','aigul','ermek'].map(whoRow))}<details class="card box def"><summary>${t('dm_others')}${I('down')}</summary>${['u_bpak','u_bakyt','u_jol','u_chuy','u_nur','oper'].map(whoRow).join('')}</details>`)}
  ${list([row('langs','chat',t('lang'),LANGS[lang()],I('next')),row('go:support','user',t('support'),t('supportD'),I('next')),row('go:feedback','idea',t('improve'),t('improveD'),I('next')),row('go:news','flag',t('news'),'',I('next')),row('exit','back',t('exit'),t('exitX'))])}`)};
 Object.assign(A,{comp(c){S.company=c;go('home')},addComp(){S.f.onb={q:'',step:1,scope:'all',power:'dir'};go('onb')},hintsSw(){S.noHints=!S.noHints;if(!S.noHints)S.hints={};save();draw()},
  exit(){S.auth={};drop('auth');S.actor='ivan';S.company='ala';go('intro')}});
