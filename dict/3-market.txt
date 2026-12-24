@@ -1,0 +1,206 @@
+onAsk|По запросу|Суроо боюнча|On request
+delivBy|Привезут {d}|{d} жеткиришет|Arrives {d}
+doneBy|Выполнят {d}|{d} аткарышат|Done by {d}
+delivery|Доставка|Жеткирүү|Delivery
+travel|Выезд|Баруу|Call-out
+del_incl|Включена|Баага кирет|Included
+del_fixed|Отдельная сумма|Өзүнчө сумма|Separate charge
+del_unknown|Не указана|Көрсөтүлгөн эмес|Not stated
+del_pickup|Самовывоз|Өзү алып кетүү|Pick-up
+yours|Ваше предложение|Сиздин сунуш|Your offer
+toCompare|Сравнить|Салыштыруу|Compare
+inCompare|Убрать из сравнения|Салыштыруудан алуу|Remove from comparison
+k_good|Товар|Товар|Goods
+k_service|Услуга|Кызмат|Service
+inStock|В наличии|Кампада бар|In stock
+toMake|Под заказ|Буйрутма менен|Made to order
+until|до {d}|{d} чейин|by {d}
+nearOnly|Рядом с местом поставки|Жеткирүү жерине жакын|Near the delivery place
+searchPh|Товар, услуга или компания|Товар, кызмат же компания|Goods, service or company
+place|Место поставки|Жеткирүү жери|Delivery place
+myReqs|Мои заявки|Менин суроо-талаптарым|My requests
+incoming|Входящие запросы|Келген суроо-талаптар|Incoming requests
+myOffers|Мои предложения|Менин сунуштарым|My offers
+cmpNow|Сравнение: {t}|Салыштыруу: {t}|Comparison: {t}
+filters|Фильтры|Чыпкалар|Filters
+found|Найдено: {n}|Табылды: {n}|Found: {n}
+so_dist|Сначала ближайшие|Адегенде жакындары|Nearest first
+so_date|Сначала быстрые|Адегенде тезирээктери|Earliest first
+so_total|Сначала с меньшим итогом|Адегенде арзаныраагы|Lowest total first
+nothing|Ничего не нашлось|Эч нерсе табылган жок|Nothing found
+nothingX|Снимите фильтр или отправьте заявку: введённые условия сохранятся.|Чыпканы алып салыңыз же суроо-талап жөнөтүңүз: шарттар сакталат.|Remove a filter or send a request: your details will be kept.
+dropFilters|Снять фильтры|Чыпкаларды алуу|Clear filters
+makeReq|Создать заявку|Суроо-талап түзүү|Create a request
+fair|Место в списке нельзя купить. Комиссии со сделок нет.|Тизмедеги орунду сатып алууга болбойт. Бүтүмдөрдөн комиссия алынбайт.|Positions cannot be bought. There is no commission on deals.
+needVol|Нужный объём|Керектүү көлөм|Quantity needed
+kindL|Вид|Түрү|Kind
+sort|Порядок|Тартиби|Sort by
+fewData|Мало данных|Маалымат аз|Not enough data
+doneN|Завершено заказов: {n}|Аткарылган буйрутма: {n}|Completed orders: {n}
+factLine|Завершено {n}, полностью {f}, в срок {o}. С {d}|Аткарылды {n}, толук {f}, мөөнөтүндө {o}. {d} бери|{n} completed, {f} in full, {o} on time. Since {d}
+company|Компания|Компания|Company
+chars|Характеристики|Мүнөздөмөлөрү|Details
+zone|Зона обслуживания|Тейлөө аймагы|Service area
+updated|Обновлено {d}|{d} жаңыртылган|Updated {d}
+amount|Объём|Көлөмү|Amount
+needQty|Сколько нужно|Канча керек|How much you need
+hasDeal|По этому предложению уже есть закупка {no}.|Бул сунуш боюнча {no} сатып алуусу бар.|There is already purchase {no} for this offer.
+openReq|Открыть заявку|Өтүнмөнү ачуу|Open the request
+order_|Оформить закупку|Сатып алууну тариздөө|Place an order
+askTerms|Запросить условия|Шарттарын суроо|Ask for terms
+noBuyRight|Ваша роль не создаёт закупки.|Ролуңуз сатып алууну түзө албайт.|Your role cannot create purchases.
+complain|Пожаловаться|Даттануу|Report
+packs|Упаковок|Таңгактар|Packs
+realQty|Получите|Аласыз|You receive
+extra|Сверх нужного|Керегинен ашык|Extra
+price|Цена|Баасы|Price
+unitPrice|Цена за единицу|Бирдин баасы|Unit price
+goodsSum|Стоимость товара|Товардын баасы|Goods
+dueDate|Дата поставки|Жеткирүү күнү|Delivery date
+doDate|Дата исполнения|Аткаруу күнү|Completion date
+totDel|Итого с доставкой|Жеткирүү менен жалпысы|Total with delivery
+knownPart|Известная часть|Белгилүү бөлүгү|Known part
+from_|от {s}|{s} баштап|from {s}
+minStep|Минимум {a}, шаг {b}|Эң азы {a}, кадамы {b}|Minimum {a}, step {b}
+checkedCo|Регистрация проверена|Каттоосу текшерилген|Registration checked
+uncheckedCo|Проверка не завершена|Текшерүү аягына чыккан эмес|Check not finished
+checkedX|Предприятие и полномочия представителя подтверждены {d}. Это не оценка качества работы.|Ишкана жана өкүлдүн ыйгарым укугу {d} ырасталган. Бул иштин сапатына баа эмес.|The business and its representative were confirmed on {d}. This does not rate their work.
+uncheckedX|Компания пока не может торговать на рынке.|Компания азырынча базарда соода кыла албайт.|This company cannot trade in the Market yet.
+history|История|Тарых|History
+historyX|Считаем только завершённые заказы на рынке. Точку и компанию показываем отдельно, общего балла нет.|Базардагы аткарылган буйрутмалар гана эсептелет. Түйүн жана компания өзүнчө көрсөтүлөт, жалпы балл жок.|Only completed Market orders count. The location and the company are shown separately, with no overall score.
+points|Точки|Түйүндөр|Locations
+offersH|Предложения|Сунуштар|Offers
+noOffers|Предложений пока нет|Азырынча сунуш жок|No offers yet
+noOffersX|Разместите товар или услугу. Склад для этого не нужен.|Товар же кызмат жайгаштырыңыз. Ал үчүн кампа керек эмес.|List goods or a service. You do not need stock tracking for this.
+reviews|Отзывы|Пикирлер|Reviews
+rvFrom|{c}, заказ {no}, {d}|{c}, буйрутма {no}, {d}|{c}, order {no}, {d}
+rvTime|Выполнено в срок|Мөөнөтүндө аткарылды|On time
+rvLate|Срок нарушен|Мөөнөтү бузулган|Late
+rvFull|Объём полный|Көлөмү толук|In full
+rvShort|Объём неполный|Көлөмү толук эмес|Not in full
+appealed|Обжалуется|Даттануу каралууда|Under appeal
+cmpNone|Сравнивать пока нечего|Салыштыра турган сунуш жок|Nothing to compare yet
+cmpNoneX|Отметьте до трёх предложений на рынке.|Базарда үчкө чейин сунуш белгилеңиз.|Tick up to three offers in the Market.
+cmpN|Предложений: {n}. Одно количество, место и срок для всех|Сунуштар: {n}. Баарына бирдей сан, жер жана мөөнөт|Offers: {n}. Same quantity, place and date for all
+needBy|Нужно к дате|Качан керек|Needed by
+byDist|По расстоянию|Аралык боюнча|By distance
+byTot|По итогу|Жалпы сумма боюнча|By total
+sDist|Сначала ближайшие к месту поставки|Адегенде жеткирүү жерине жакындары|Nearest to the delivery place first
+sTot|Сначала с меньшей полной стоимостью|Адегенде толук баасы азыраагы|Lowest full cost first
+distance|Расстояние|Аралыгы|Distance
+late|Не успевает к сроку|Мөөнөткө үлгүрбөйт|Misses your date
+pend|Ждёт согласования|Макулдашууну күтүүдө|Waiting for approval
+totUnknown|Полная стоимость неизвестна|Толук баасы белгисиз|Full cost unknown
+moreBy|Дороже на {s}|{s} кымбат|{s} more
+clarify|Уточнить|Тактоо|Clarify
+terms|Условия|Шарттары|Terms
+cmpUnits|Нельзя сравнить без пересчёта единиц: {l}|Өлчөм бирдиктерин которбой салыштырууга болбойт: {l}|Cannot compare without converting units: {l}
+ourPoint|Наша точка|Биздин түйүн|Our location
+newOrder|Новая закупка|Жаңы сатып алуу|New purchase
+qty|Количество|Саны|Quantity
+buyNote|Поставщик получит заказ и подтвердит его. Платёж не отправится.|Жеткирүүчү буйрутманы алып, ырастайт. Төлөм жөнөтүлбөйт.|The supplier will get the order and confirm it. No payment is sent.
+buyNoteAsk|Сначала закупку согласует владелец.|Адегенде сатып алууну ээси макулдашат.|The owner approves the purchase first.
+orderFor|Заказать на {s}|{s} буйрутма берүү|Order for {s}
+toApprove|Отправить на согласование|Макулдашууга жөнөтүү|Send for approval
+addGood|Разместить товар|Товар жайгаштыруу|List goods
+addServ|Предложить услугу|Кызмат сунуштоо|Offer a service
+os_pub|Опубликовано|Жарыяланган|Published
+os_draft|Черновик|Долбоор|Draft
+os_off|Снято|Алынган|Withdrawn
+preview|Предпросмотр|Алдын ала көрүү|Preview
+previewX|Так предложение увидит покупатель.|Сатып алуучу сунушту ушундай көрөт.|This is how a buyer will see the offer.
+publish|Опубликовать|Жарыялоо|Publish
+published|Опубликовано. Предложение видно на рынке|Жарыяланды. Сунуш базарда көрүнөт|Published. The offer is in the Market
+editOffer|Изменить предложение|Сунушту өзгөртүү|Edit offer
+title_|Название|Аталышы|Name
+category|Категория|Категория|Category
+workKind|Вид и состав работ|Иштин түрү жана курамы|What the work includes
+unit|Единица|Өлчөмү|Unit
+priceFor|Цена за единицу или упаковку, сом|Бирдин же таңгактын баасы, сом|Price per unit or pack, KGS
+askHint|Оставьте пустым, если цена по запросу|Баасы суроо боюнча болсо, бош калтырыңыз|Leave empty for price on request
+packSize|В одной упаковке|Бир таңгакта|In one pack
+minPacks|Минимум упаковок|Эң аз таңгак|Minimum packs
+stepPacks|Шаг, упаковок|Кадамы, таңгак|Step, packs
+avail|Наличие|Барбы|Availability
+delCost|Стоимость доставки, сом|Жеткирүү баасы, сом|Delivery cost, KGS
+limits|Ограничения|Чектөөлөр|Limits
+noBrand|Без бренда|Брендсиз|No brand
+update|Обновить|Жаңыртуу|Update
+unpub|Снять с публикации|Жарыядан алуу|Withdraw
+rq_open|Открытые|Ачык|Open
+rq_draft|Черновики|Долбоорлор|Drafts
+rq_closed|Закрытые|Жабык|Closed
+rq_done|Поставщик выбран|Жеткирүүчү тандалды|Supplier chosen
+rq_late|Срок ответа прошёл|Жооп мөөнөтү өттү|Reply date has passed
+mode_direct|Одному поставщику|Бир жеткирүүчүгө|To one supplier
+mode_directX|Запрос увидит только выбранная компания|Суроо-талапты тандалган компания гана көрөт|Only the chosen company sees it
+mode_closed|По приглашению|Чакыруу боюнча|By invitation
+mode_closedX|Несколько компаний, друг о друге они не знают|Бир нече компания, алар бири-бирин билбейт|Several companies who do not see each other
+mode_open|Открытая заявка|Ачык суроо-талап|Open request
+mode_openX|Все проверенные компании, ответы видите только вы|Бардык текшерилген компаниялар, жоопторду сиз гана көрөсүз|All checked companies, only you see the replies
+replyBy|Ответ до {d}|Жооп {d} чейин|Reply by {d}
+nReplies|Ответов: {n}|Жооптор: {n}|Replies: {n}
+noReqs|Заявок пока нет|Азырынча суроо-талап жок|No requests yet
+noReqsX|Опишите, что нужно, и получите условия от поставщиков.|Эмне керек экенин жазып, жеткирүүчүлөрдөн шарттарды алыңыз.|Describe what you need and get terms from suppliers.
+inc_new|Новые|Жаңы|New
+inc_open|Открытые|Ачык|Open
+inc_mine|Мои ответы|Менин жоопторум|My replies
+incNone|Новых запросов нет|Жаңы суроо-талап жок|No new requests
+incNoneX|Здесь появятся приглашения и открытые заявки по вашему профилю.|Бул жерде чакыруулар жана профилиңизге ылайык ачык суроо-талаптар пайда болот.|Invitations and open requests that fit your profile will appear here.
+fitOnly|Только по моему профилю|Менин профилим боюнча гана|Only for my profile
+showAllReq|Показать заявки других категорий|Башка категориялардагыны көрсөтүү|Show other categories
+rs_sent|Ответ отправлен|Жооп жөнөтүлдү|Reply sent
+rs_won|Выбран|Тандалды|Chosen
+rs_lost|Выбран другой поставщик|Башка жеткирүүчү тандалды|Another supplier was chosen
+rs_no|Вы отказались|Сиз баш тарттыңыз|You declined
+checkReq|Проверьте перед отправкой|Жөнөтүү алдында текшериңиз|Check before sending
+checkReqX|После отправки получатели увидят эти условия.|Жөнөтүлгөндөн кийин алуучулар бул шарттарды көрөт.|Recipients will see these terms once sent.
+whoSees|Кто увидит|Ким көрөт|Who will see it
+seesOpen|Проверенные компании с подходящим профилем|Профили ылайыктуу текшерилген компаниялар|Checked companies with a matching profile
+position|Позиция|Аталышы|Item
+prec_city|Только город|Шаар гана|City only
+prec_area|Город и район|Шаар жана район|City and district
+prec_exact|Точный адрес|Так дарек|Exact address
+precL|Точность адреса|Даректин тактыгы|Address detail
+replyTill|Ответить до|Жооп мөөнөтү|Reply by
+repliesPrivate|Поставщики не увидят приглашённых конкурентов и чужие цены.|Жеткирүүчүлөр башка чакырылгандарды жана алардын бааларын көрбөйт.|Suppliers will not see other invitees or their prices.
+modeChanged|Подтверждаю смену видимости: {a} на {b}|Көрүнүштү өзгөртүүнү ырастайм: {a} ордуна {b}|I confirm the visibility change: {a} to {b}
+confirmMode|Подтвердите смену видимости|Көрүнүштү өзгөртүүнү ырастаңыз|Please confirm the visibility change
+modeL|Кому отправить|Кимге жөнөтүү|Who to send to
+pickOne|Выберите поставщика|Жеткирүүчүнү тандаңыз|Choose a supplier
+pickMany|Выберите компании|Компанияларды тандаңыз|Choose companies
+noCands|В этой категории подходящих компаний нет. Смените категорию или отправьте открытую заявку.|Бул категорияда ылайыктуу компания жок. Категорияны алмаштырыңыз же ачык суроо-талап жөнөтүңүз.|No companies in this category. Change the category or send an open request.
+whatNeed|Что нужно|Эмне керек|What you need
+replies|Ответы|Жооптор|Replies
+substitute|Замена|Алмаштыруу|Substitute
+versions|Версии условий|Шарттардын версиялары|Versions of terms
+expired|Срок условий истёк|Шарттардын мөөнөтү бүттү|Terms have expired
+lessQty|Объём меньше запрошенного|Көлөмү суралгандан аз|Less than requested
+askNew|Попросить обновить|Жаңыртууну суроо|Ask to renew
+asked|Поставщик получил просьбу обновить условия|Жеткирүүчүгө шарттарды жаңыртуу өтүнүчү жетти|The supplier was asked to renew the terms
+pickIt|Выбрать|Тандоо|Choose
+openOrder|Открыть заказ|Буйрутманы ачуу|Open the order
+write|Написать|Жазуу|Message
+noReplies|Ответов пока нет|Азырынча жооп жок|No replies yet
+noRepliesX|Можно изменить срок, уточнить требования или пригласить поставщика. Новые получатели сами не добавляются.|Мөөнөттү өзгөртүп, талаптарды тактап же жеткирүүчү чакырсаңыз болот. Жаңы алуучулар өзүнөн-өзү кошулбайт.|You can change the date, clarify the request or invite a supplier. Recipients are never added automatically.
+changeReq|Изменить заявку|Суроо-талапты өзгөртүү|Change the request
+inviteSup|Пригласить поставщика|Жеткирүүчүнү чакыруу|Invite a supplier
+inviteSupX|Компания увидит эту заявку. Остальные участники ей не видны.|Компания бул суроо-талапты көрөт. Калган катышуучулар ага көрүнбөйт.|The company will see this request but not the other participants.
+invited|Приглашение отправлено внутри демо|Чакыруу демонун ичинде жөнөтүлдү|Invitation sent inside the demo
+refused|Отказались|Баш тартышты|Declined
+closeReq|Закрыть заявку|Суроо-талапты жабуу|Close the request
+onlyYou|Другие ответы вам не видны, ваш ответ видит только покупатель.|Башка жооптор сизге көрүнбөйт, сиздин жоопту сатып алуучу гана көрөт.|You cannot see other replies, and only the buyer sees yours.
+reqLate|Срок ответа прошёл. Попросите покупателя продлить его.|Жооп мөөнөтү өттү. Сатып алуучудан узартууну сураныңыз.|The reply date has passed. Ask the buyer to extend it.
+yourReply|Ваш ответ|Сиздин жооп|Your reply
+newVersion|Новая версия условий|Шарттардын жаңы версиясы|New version of terms
+sendReply|Отправить ответ|Жооп жөнөтүү|Send reply
+sendVersion|Отправить новую версию|Жаңы версияны жөнөтүү|Send new version
+replySent|Ответ отправлен покупателю|Жооп сатып алуучуга жөнөтүлдү|Reply sent to the buyer
+refuse|Отказаться|Баш тартуу|Decline
+cm_breach|Нарушение|Эреже бузуу|Breach
+cm_spam|Спам|Спам|Spam
+cm_false|Неверные сведения|Туура эмес маалымат|False information
+whatHappened|Что произошло|Эмне болду|What happened
+complainX|Обращение увидит оператор. Статус появится в разделе «Поддержка».|Кайрылууну оператор көрөт. Абалы «Колдоо» бөлүмүндө чыгат.|The operator will review it. The status appears in Support.
+appealX|Оператор рассмотрит решение повторно.|Оператор чечимди кайра карайт.|The operator will review the decision again.
+appealWhy|Почему решение неверно|Эмне үчүн чечим туура эмес|Why the decision is wrong

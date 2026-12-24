@@ -1,0 +1,241 @@
+st_approve|Ждёт согласования|Макулдашууну күтүүдө|Waiting for approval
+st_confirm|Ждёт подтверждения поставщика|Жеткирүүчүнүн ырастоосун күтүүдө|Waiting for the supplier to confirm
+st_buyerOk|Ждёт решения покупателя|Сатып алуучунун чечимин күтүүдө|Waiting for the buyer
+st_dispute|Открыт спор|Талаш ачылган|Dispute open
+st_done|Исполнено|Аткарылды|Completed
+st_way|В пути, ждёт приёмки|Жолдо, кабыл алууну күтүүдө|On the way, to be received
+st_result|Результат передан|Жыйынтык өткөрүлдү|Result handed over
+st_partial|Принято частично|Бөлүгү кабыл алынды|Partly received
+st_await|Ожидает отгрузки|Жөнөтүүнү күтүүдө|Waiting to be shipped
+st_await_ok|Согласовано. Ожидает поставки|Макулдашылды. Жеткирүү күтүлүүдө|Approved. Awaiting delivery
+st_declined|Поставщик отказался|Жеткирүүчү баш тартты|Supplier declined
+st_cancelled|Отменено|Жокко чыгарылды|Cancelled
+st_rejected|Не согласовано|Макулдашылган жок|Not approved
+w_buyer|Ждём решения покупателя.|Сатып алуучунун чечимин күтүп жатабыз.|Waiting for the buyer.
+w_owner|Ждём решения владельца. Он уже получил уведомление.|Ээсинин чечимин күтүп жатабыз. Ага билдирүү барды.|Waiting for the owner. They have been notified.
+w_seller|Ждём ответа поставщика.|Жеткирүүчүнүн жообун күтүп жатабыз.|Waiting for the supplier.
+w_ship|Отгрузку отмечает кладовщик или менеджер продаж.|Жөнөтүүнү кампачы же сатуу менеджери белгилейт.|The warehouse keeper or sales manager records shipping.
+w_recv|Товар в пути. Покупатель отметит фактический объём.|Товар жолдо. Сатып алуучу чыныгы көлөмдү белгилейт.|The goods are on the way. The buyer will record what arrives.
+w_result|Результат передан. Ждём приёмку покупателя.|Жыйынтык өткөрүлдү. Сатып алуучунун кабыл алуусун күтөбүз.|The result is handed over. Waiting for the buyer to accept it.
+w_keeper|Приёмку отмечает кладовщик или владелец.|Кабыл алууну кампачы же ээси белгилейт.|The warehouse keeper or owner records the receipt.
+approveFor|Согласовать на {s}|{s} макулдашуу|Approve for {s}
+approveNote|Платёж не отправится. Товар поступит на склад после приёмки.|Төлөм жөнөтүлбөйт. Товар кабыл алынгандан кийин кампага кирет.|No payment will be sent. The goods enter stock after you receive them.
+rejectIt|Не согласовывать|Макулдашпоо|Do not approve
+changeTerms|Предложить другие условия|Башка шарттарды сунуштоо|Propose other terms
+lackStock|На складе доступно меньше, чем в заказе. Подтвердить можно, если успеете пополнить.|Кампада буйрутмадагыдан аз бар. Толтурууга үлгүрсөңүз, ырастай аласыз.|Less is available than ordered. You can confirm if you will restock in time.
+confirmOrder|Подтвердить заказ|Буйрутманы ырастоо|Confirm the order
+confirmNote|Покупатель получит подтверждение.|Сатып алуучу ырастоону алат.|The buyer will get the confirmation.
+confirmNoteS|Товар попадёт в резерв, со склада спишется при отгрузке.|Товар резервге кирет, кампадан жөнөтүлгөндө чыгарылат.|The goods will be reserved and leave stock when shipped.
+confirmed|Заказ подтверждён|Буйрутма ырасталды|Order confirmed
+decline|Отказать|Баш тартуу|Decline
+cancelOrder|Отменить заказ|Буйрутманы жокко чыгаруу|Cancel the order
+acceptFor|Принять условия на {s}|{s} шарттарын кабыл алуу|Accept terms for {s}
+termsNo|Оставить прежние условия|Мурунку шарттарды калтыруу|Keep the earlier terms
+chH|Предложено отменить остаток|Калдыкты жокко чыгаруу сунушталды|Cancelling the rest is proposed
+chX|Не поставлено {q}. После отмены сумма заказа станет {s}.|{q} жеткирилген жок. Жокко чыгарылса, буйрутманын суммасы {s} болот.|{q} not delivered. After cancelling, the order will be {s}.
+withdraw|Отозвать предложение|Сунушту кайтарып алуу|Withdraw the proposal
+chOk|Согласиться на отмену|Жокко чыгарууга макул|Agree to cancel
+chNo|Нет, поставка нужна|Жок, жеткирүү керек|No, keep the delivery
+resultX|Что сделано|Эмне жасалды|What was done
+giveResult|Передать результат и акт|Жыйынтыкты жана актыны өткөрүү|Hand over the result and act
+giveResultN|Акт создастся автоматически. Движений по складу не будет.|Акт өзү түзүлөт. Кампада кыймыл болбойт.|The act is created automatically. Stock is not affected.
+restLeft|Осталось поставить {q}.|{q} жеткирүү калды.|{q} left to deliver.
+shipQty|Отгружаем|Жөнөтөбүз|Shipping
+recvQty|Приняли фактически|Чындыгында кабыл алынды|Actually received
+wh|Склад|Кампа|Warehouse
+shipIt|Отметить отгрузку|Жөнөтүүнү белгилөө|Record shipping
+shipRest|Отгрузить остаток|Калдыгын жөнөтүү|Ship the rest
+shipNote|Накладная создастся автоматически.|Жүк кагазы өзү түзүлөт.|A waybill is created automatically.
+shipNoteS|Количество спишется со склада, резерв освободится. Накладная создастся автоматически.|Саны кампадан чыгарылат, резерв бошойт. Жүк кагазы өзү түзүлөт.|Stock goes down, the reserve is released and a waybill is created.
+askCancel|Предложить отменить {q}|{q} жокко чыгарууну сунуштоо|Propose cancelling {q}
+resultH|Результат услуги|Кызматтын жыйынтыгы|Service result
+resultDone|Работа выполнена.|Иш аткарылды.|The work is done.
+acceptResult|Принять результат на {s}|{s} жыйынтыгын кабыл алуу|Accept the result for {s}
+acceptResN|Оплата отмечается отдельно.|Төлөм өзүнчө белгиленет.|Payment is recorded separately.
+remarks|Есть замечания|Эскертүүлөр бар|I have remarks
+inWaybill|В накладной {q}.|Жүк кагазында {q}.|The waybill says {q}.
+shortWhy|Не хватает {q}. Причина|{q} жетпейт. Себеби|{q} missing. Reason
+why_short|Привезли меньше|Аз алып келишти|Less was delivered
+why_broken|Повреждено|Бузулган|Damaged
+why_wrong|Не тот товар|Башка товар|Wrong goods
+recvIt|Принять поставку|Жеткирүүнү кабыл алуу|Receive the delivery
+clientTook|Клиент принял|Кардар кабыл алды|The client accepted
+recvNote|Долг появится только за принятый объём.|Карыз кабыл алынган көлөмгө гана пайда болот.|You will owe only for what was received.
+recvNoteS|На склад и в долг попадёт только принятое количество.|Кампага жана карызга кабыл алынган сан гана кирет.|Only the received quantity goes into stock and debt.
+ok1|Поставщик видит подтверждённый заказ|Жеткирүүчү ырасталган буйрутманы көрөт|The supplier sees the confirmed order
+ok2|Платёж не отправлен|Төлөм жөнөтүлгөн жок|No payment was sent
+ok3|Приёмку отметите, когда привезут товар|Товар келгенде кабыл алууну белгилейсиз|Record the receipt when the goods arrive
+ok3s|Товар появится в «К получению», остаток пока не изменится|Товар «Күтүлүүдө» тизмесине кирет, калдык азырынча өзгөрбөйт|The goods show as incoming, stock does not change yet
+toHome|На главную|Башкы бетке|To Home
+toBuys|К закупкам|Сатып алууларга|To purchases
+restH|Не поставлено {q}|{q} жеткирилген жок|{q} not delivered
+restX|Попросите довезти остаток или предложите поставщику отменить его.|Калдыгын жеткирүүнү сураңыз же жеткирүүчүгө аны жокко чыгарууну сунуштаңыз.|Ask for the rest or propose cancelling it.
+restAsked|Поставщик получил просьбу довезти остаток {d}.|Калдыгын жеткирүү өтүнүчү жеткирүүчүгө {d} жетти.|The supplier was asked to deliver the rest on {d}.
+askRestB|Попросить довезти {q}|{q} жеткирүүнү суроо|Ask to deliver {q}
+cutRest|Закрыть без остатка {q}|{q} калдыгысыз жабуу|Close without the remaining {q}
+openDispute|Открыть спор|Талаш ачуу|Open a dispute
+disputeH|Спор по заказу|Буйрутма боюнча талаш|Order dispute
+disputeW|Спорная часть не закроется сама. Решение вынесет оператор, стороны могут договориться раньше.|Талаш бөлүгү өзү жабылбайт. Чечимди оператор чыгарат, тараптар андан мурда макулдаша алышат.|The disputed part will not close by itself. The operator decides, or you can settle it earlier.
+dispBack|Вопрос решён, закрыть спор|Маселе чечилди, талашты жабуу|Settled, close the dispute
+discuss|Обсудить в чате|Чатта талкуулоо|Discuss in chat
+repeat|Повторить закупку|Сатып алууну кайталоо|Repeat the purchase
+doneOwe|Осталось оплатить {s}.|{s} төлөө калды.|{s} left to pay.
+doneX|Обязательства по заказу закрыты.|Буйрутма боюнча милдеттер жабылды.|Everything on this order is settled.
+repTask|Напомнить о повторной продаже|Кайра сатууну эскертүү|Remind about a repeat sale
+repTaskX|Предложить повтор заказа {no}|{no} буйрутмасын кайталоону сунуштоо|Offer to repeat order {no}
+taskAdded|Задача добавлена|Тапшырма кошулду|Task added
+newTerms|Новая версия условий: {v}|Шарттардын жаңы версиясы: {v}|New version of terms: {v}
+m3_h|Заказ и поставка|Буйрутма жана жеткирүү|Order and delivery
+m3_ord|Заказано|Буйрутма|Ordered
+m3_bill|В накладной|Жүк кагазында|Waybill
+m3_recv|Принято|Кабыл алынды|Received
+m3_diff|Разница|Айырма|Difference
+lines|Позиции|Саптар|Lines
+sumWas|Исходная сумма|Баштапкы сумма|Original amount
+sumCut|Уменьшение|Азайтуу|Reduction
+sumNew|Новая сумма|Жаңы сумма|New amount
+shortStock|Если товар остался у вас, исправьте остаток.|Товар сизде калса, калдыкты оңдоңуз.|If the goods are still with you, correct your stock.
+corrB|Сделать корректировку|Оңдоо киргизүү|Make a correction
+oweUs|Нам должны|Бизге карыз|Owed to us
+weOwe|Мы должны|Биз карызбыз|We owe
+accepted|Принято|Кабыл алынды|Accepted
+paidOut|Оплачено|Төлөндү|Paid
+payTill|Оплатить до|Төлөө мөөнөтү|Pay by
+overdue|Просрочено|Мөөнөтү өттү|Overdue
+advance|Аванс|Аванс|Advance
+left|Остаток|Калды|Left to pay
+voided|Исправлено|Оңдолгон|Corrected
+fixPay|Исправить|Оңдоо|Correct
+markPaid|Отметить оплату|Төлөмдү белгилөө|Record a payment
+defer|Отсрочка|Мөөнөтүн узартуу|Extend the date
+docs|Документы|Документтер|Documents
+noDocs|Документов нет|Документ жок|No documents
+newDoc|Создать|Түзүү|Create
+upload|Загрузить|Жүктөө|Upload
+yourReview|Ваш отзыв|Сиздин пикир|Your review
+leaveReview|Оставить отзыв|Пикир калтыруу|Leave a review
+relatedNo|Стороны связаны общим владельцем, поэтому отзывы по этому заказу не принимаются.|Тараптардын ээси бир, ошондуктан бул буйрутма боюнча пикир кабыл алынбайт.|Both sides share an owner, so reviews are not accepted for this order.
+decision|Решение|Чечим|Decision
+lg_import|Запись из истории примера|Үлгү тарыхынан жазуу|Record from the sample history
+chat|Чат|Чат|Chat
+shipped|Отгрузка отмечена|Жөнөтүү белгиленди|Shipping recorded
+resultSent|Результат передан покупателю|Жыйынтык сатып алуучуга өткөрүлдү|Result handed to the buyer
+received|Приёмка сохранена|Кабыл алуу сакталды|Receipt saved
+priceNew|Цена изменилась: было {a}, сейчас {b}|Баасы өзгөрдү: {a} болчу, азыр {b}|The price changed: it was {a}, now {b}
+priceSame|Условия актуальны, проверьте количество|Шарттар актуалдуу, санын текшериңиз|The terms are current, check the quantity
+priceAsk|Прежнее предложение снято. Запросите новую цену|Мурунку сунуш алынган. Жаңы баасын сураңыз|The earlier offer is gone. Ask for a new price
+priceCheck|Проверьте цену: подставлена прошлая|Баасын текшериңиз: мурунку коюлду|Check the price: the last one is filled in
+termsSent|Новые условия отправлены|Жаңы шарттар жөнөтүлдү|New terms sent
+dispSent|Спор открыт, оператор получил обращение|Талаш ачылды, операторго кайрылуу жетти|Dispute opened, the operator has it
+paySaved|Оплата отмечена. Остаток {s}|Төлөм белгиленди. Калды {s}|Payment recorded. Left to pay {s}
+fixed|Исправлено, история сохранена|Оңдолду, тарыхы сакталды|Corrected, the history is kept
+payTask|Проверить оплату {no}, {s}|{no} төлөмүн текшерүү, {s}|Check payment {no}, {s}
+reviewSent|Отзыв сохранён|Пикир сакталды|Review saved
+reasonFor|Причина для покупателя|Сатып алуучу үчүн себеп|Reason for the buyer
+termsX|Условия вступят в силу, когда их подтвердит вторая сторона.|Шарттар экинчи тарап ырастаганда күчүнө кирет.|The terms take effect when the other side confirms.
+sendTerms|Отправить условия|Шарттарды жөнөтүү|Send terms
+dispX|Спор относится к конкретной позиции и количеству.|Талаш белгилүү бир товарга жана санга тиешелүү.|A dispute covers a specific item and quantity.
+dispWhat|Что не так|Эмне туура эмес|What is wrong
+dispSend|Передать оператору|Операторго берүү|Send to the operator
+payX|{no}. Осталось {s}. Platforma не списывает деньги, здесь отмечается оплата, прошедшая вне сервиса.|{no}. {s} калды. Platforma акча чыгарбайт, бул жерде сырттан жасалган төлөм белгиленет.|{no}. {s} left. Platforma does not move money, you record a payment made elsewhere.
+basisP|Основание|Негизи|Basis
+savePay|Сохранить оплату|Төлөмдү сактоо|Save payment
+voidX|Запись на {s} останется в истории как исправленная.|{s} жазуусу тарыхта оңдолгон катары калат.|The {s} record will stay in the history as corrected.
+rightSum|Верная сумма, сом|Туура сумма, сом|Correct amount, KGS
+rightSumH|Оставьте пустым, если оплаты не было|Төлөм болбосо, бош калтырыңыз|Leave empty if there was no payment
+saveFix|Сохранить исправление|Оңдоону сактоо|Save correction
+deferX|Сейчас срок {d}.|Азыркы мөөнөт {d}.|The current date is {d}.
+remDay|Напомнить за день|Бир күн мурун эскертүү|Remind me the day before
+reviewX|Один отзыв от каждой стороны. Общего балла и звёзд нет.|Ар бир тараптан бир пикир. Жалпы балл жана жылдызча жок.|One review from each side. There is no score or stars.
+draftV|Условия, версия {v}|Шарттар, {v}-версия|Terms, version {v}
+agreedV|Согласованные условия, версия {v}|Макулдашылган шарттар, {v}-версия|Agreed terms, version {v}
+messages|Сообщения|Билдирүүлөр|Messages
+message|Сообщение|Билдирүү|Message
+ms_ok|Доставлено|Жеткирилди|Delivered
+ms_wait|Отправляется|Жөнөтүлүүдө|Sending
+ms_bad|Не отправлено|Жөнөтүлгөн жок|Not sent
+resend|Отправить снова|Кайра жөнөтүү|Send again
+msgBad|Сообщение не отправлено, текст сохранён|Билдирүү жөнөтүлгөн жок, текст сакталды|The message was not sent, the text is kept
+chatStart|Напишите первое сообщение.|Биринчи билдирүүнү жазыңыз.|Write the first message.
+noChats|Диалогов пока нет|Азырынча диалог жок|No conversations yet
+noChatsX|Чат открывается из предложения, заявки или заказа.|Чат сунуштан, суроо-талаптан же буйрутмадан ачылат.|A chat starts from an offer, request or order.
+lg_sellerOk|Поставщик подтвердил условия|Жеткирүүчү шарттарды ырастады|Supplier confirmed the terms
+lg_toApprove|Отправлено на согласование владельцу|Ээсине макулдашууга жөнөтүлдү|Sent to the owner for approval
+lg_ordered|Покупатель оформил заказ|Сатып алуучу буйрутма берди|Buyer placed the order
+lg_approved|Закупка согласована|Сатып алуу макулдашылды|Purchase approved
+lg_rejected|Закупка не состоялась|Сатып алуу болгон жок|Purchase did not go ahead
+lg_declined|Поставщик отказался|Жеткирүүчү баш тартты|Supplier declined
+lg_shipped|Отгружено, накладная {no}|Жөнөтүлдү, жүк кагазы {no}|Shipped, waybill {no}
+lg_result|Результат передан, акт {no}|Жыйынтык өткөрүлдү, акт {no}|Result handed over, act {no}
+lg_recv|Принято полностью|Толук кабыл алынды|Received in full
+lg_recvPart|Принято частично, расхождение записано|Бөлүгү кабыл алынды, айырма жазылды|Partly received, difference recorded
+lg_askCancel|Предложена отмена остатка|Калдыкты жокко чыгаруу сунушталды|Cancelling the rest proposed
+lg_cancelRest|Остаток отменён, сумма уменьшена|Калдык жокко чыгарылды, сумма азайды|Rest cancelled, amount reduced
+lg_cancelNo|Отмена остатка отклонена|Калдыкты жокко чыгаруу четке кагылды|Cancelling the rest was refused
+lg_cancelBack|Предложение об отмене отозвано|Жокко чыгаруу сунушу кайтарылды|Cancellation proposal withdrawn
+lg_askRest|Запрошена допоставка|Кошумча жеткирүү суралды|Remaining delivery requested
+lg_terms|Предложены условия, версия {v}|Шарттар сунушталды, {v}-версия|Terms proposed, version {v}
+lg_termsOk|Условия подтверждены, версия {v}|Шарттар ырасталды, {v}-версия|Terms confirmed, version {v}
+lg_termsNo|Версия {v} отклонена, действуют прежние условия|{v}-версия четке кагылды, мурунку шарттар күчүндө|Version {v} refused, earlier terms apply
+lg_dispute|Открыт спор|Талаш ачылды|Dispute opened
+lg_dispBack|Спор закрыт стороной|Талашты тарап өзү жапты|Dispute closed by the party
+lg_decision|Оператор вынес решение|Оператор чечим чыгарды|The operator made a decision
+lg_paid|Отмечена оплата {s}|{s} төлөм белгиленди|Payment of {s} recorded
+lg_void|Исправлена запись об оплате {s}|{s} төлөм жазуусу оңдолду|Payment record of {s} corrected
+lg_defer|Срок оплаты перенесён: {a}, затем {b}|Төлөм мөөнөтү жылдырылды: {a}, андан {b}|Payment date moved: {a}, then {b}
+lg_done|Заказ исполнен|Буйрутма аткарылды|Order completed
+lg_fromReq|Создано из ответа на заявку|Суроо-талапка жооптон түзүлдү|Created from a reply to a request
+lg_manual|Добавлено вручную|Кол менен кошулду|Added manually
+lg_doc|Добавлен документ {no}|{no} документи кошулду|Document {no} added
+nt_approve|Закупка {no} ждёт согласования|{no} сатып алуусу макулдашууну күтүүдө|Purchase {no} is waiting for approval
+nt_approved|Покупатель подтвердил {no}|Сатып алуучу {no} ырастады|The buyer confirmed {no}
+nt_newOrder|Новый заказ {no}|Жаңы буйрутма {no}|New order {no}
+nt_cancelled|Покупатель отменил {no}|Сатып алуучу {no} жокко чыгарды|The buyer cancelled {no}
+nt_confirmed|Поставщик подтвердил {no}|Жеткирүүчү {no} ырастады|The supplier confirmed {no}
+nt_declined|Поставщик отказался от {no}|Жеткирүүчү {no} баш тартты|The supplier declined {no}
+nt_shipped|Отгружен заказ {no}|{no} жөнөтүлдү|{no} has been shipped
+nt_result|Передан результат по {no}|{no} боюнча жыйынтык өткөрүлдү|The result for {no} was handed over
+nt_recv|Заказ {no} принят полностью|{no} толук кабыл алынды|{no} was received in full
+nt_short|Расхождение при приёмке {no}|{no} кабыл алууда айырма чыкты|Difference when receiving {no}
+nt_askRest|Покупатель ждёт остаток по {no}|Сатып алуучу {no} калдыгын күтүүдө|The buyer is waiting for the rest of {no}
+nt_askCancel|Предложено отменить остаток по {no}|{no} калдыгын жокко чыгаруу сунушталды|Cancelling the rest of {no} is proposed
+nt_cancelOk|Отмена остатка по {no} согласована|{no} калдыгын жокко чыгаруу макулдашылды|Cancelling the rest of {no} was agreed
+nt_cancelNo|Отмена остатка по {no} отклонена|{no} калдыгын жокко чыгаруу четке кагылды|Cancelling the rest of {no} was refused
+nt_terms|Новые условия по {no}|{no} боюнча жаңы шарттар|New terms for {no}
+nt_termsOk|Условия по {no} подтверждены|{no} шарттары ырасталды|Terms for {no} confirmed
+nt_termsNo|Условия по {no} отклонены|{no} шарттары четке кагылды|Terms for {no} refused
+nt_dispute|Открыт спор по {no}|{no} боюнча талаш ачылды|Dispute opened on {no}
+nt_dispBack|Спор по {no} закрыт|{no} боюнча талаш жабылды|Dispute on {no} closed
+nt_decision|Решение оператора по {no}|{no} боюнча оператордун чечими|Operator decision on {no}
+nt_review|Новый отзыв по {no}|{no} боюнча жаңы пикир|New review for {no}
+nt_due|Сегодня срок по заказу {no}|Бүгүн {no} буйрутмасынын мөөнөтү|{no} is due today
+nt_request|Новый запрос: {t}|Жаңы суроо-талап: {t}|New request: {t}
+nt_reply|{co} ответили на заявку|{co} суроо-талапка жооп берди|{co} replied to your request
+nt_refused|{co} отказались от заявки|{co} суроо-талаптан баш тартты|{co} declined your request
+nt_askNew|Покупатель просит обновить условия: {t}|Сатып алуучу шарттарды жаңыртууну сурайт: {t}|The buyer asks to renew terms: {t}
+nt_won|Ваш ответ выбран, заказ {no}|Жообуңуз тандалды, буйрутма {no}|Your reply was chosen, order {no}
+nt_lost|Выбран другой поставщик: {t}|Башка жеткирүүчү тандалды: {t}|Another supplier was chosen: {t}
+nt_msg|Сообщение от {co}|{co} билдирүүсү|Message from {co}
+nt_low|Низкий остаток: {t}|Калдык аз: {t}|Low stock: {t}
+nt_task|Новая задача: {t}|Жаңы тапшырма: {t}|New task: {t}
+nt_remind|Напоминание: {t}|Эскертүү: {t}|Reminder: {t}
+nt_doc|{co} прислали документ {no}|{co} {no} документин жөнөттү|{co} sent document {no}
+nt_link|{co} просят связать карточку с вашей компанией|{co} карточканы компанияңыз менен байлоону сурайт|{co} asks to link a record with your company
+nt_linkOk|{co} подтвердили связь|{co} байланышты ырастады|{co} confirmed the link
+nt_linkNo|{co} отклонили связь|{co} байланышты четке какты|{co} declined the link
+nt_joined|Сотрудник принял приглашение|Кызматкер чакырууну кабыл алды|An employee accepted the invitation
+nt_role|Ваши права изменены|Укуктарыңыз өзгөртүлдү|Your permissions have changed
+nt_answer|Ответ на ваше обращение|Кайрылууңузга жооп|A reply to your request
+nt_released|Ваше предложение вышло в обновлении|Сунушуңуз жаңыртууда чыкты|Your suggestion has been released
+nt_verif_ok|Компания подтверждена, торговля открыта|Компания ырасталды, соода ачылды|Company confirmed, trading is open
+nt_verif_clarify|Для проверки нужны уточнения|Текшерүү үчүн тактоо керек|The check needs more details
+nt_verif_no|Проверка отклонена, причина внутри|Текшерүү четке кагылды, себеби ичинде|The check was refused, see the reason
+nt_power_ok|Доступ к точке открыт|Түйүнгө уруксат ачылды|Access to the location is open
+nt_power_clarify|Уточните полномочия|Ыйгарым укукту тактаңыз|Clarify your authority
+nt_power_no|В доступе отказано|Уруксат берилген жок|Access was refused
+nt_brand_ok|Бренд подтверждён|Бренд ырасталды|Brand confirmed
+nt_brand_clarify|По бренду нужны уточнения|Бренд боюнча тактоо керек|The brand needs more details
+nt_brand_no|Бренд не подтверждён|Бренд ырасталган жок|Brand not confirmed
+nt_hidden|Предложение скрыто оператором|Сунушту оператор жашырды|The operator hid an offer
+nt_limit|Торговля ограничена, причина внутри|Соода чектелди, себеби ичинде|Trading is limited, see the reason
+nt_lift|Ограничение снято|Чектөө алынды|The limit was lifted

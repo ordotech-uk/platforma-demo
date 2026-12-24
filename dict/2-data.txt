@@ -1,0 +1,113 @@
+bishkekCity|Бишкек|Бишкек|Bishkek
+oshCity|Ош|Ош|Osh
+pl_bishkek|Бишкек|Бишкек|Bishkek
+pl_alamedin|Аламедин|Аламүдүн|Alamedin
+pl_osh|Ош|Ош|Osh
+cat_pack|Упаковка|Таңгак|Packaging
+cat_food|Продукты|Азык-түлүк|Food
+cat_coffee|Кофе|Кофе|Coffee
+cat_build|Стройматериалы|Курулуш материалдары|Building materials
+cat_logi|Перевозки|Ташуу|Transport
+cat_serv|Сервис|Сервис|Services
+role_owner|Владелец|Ээси|Owner
+role_staff|Сотрудник|Кызматкер|Employee
+role_buyer|Закупщик|Сатып алуучу|Buyer
+role_sales|Менеджер продаж|Сатуу менеджери|Sales manager
+role_keeper|Кладовщик|Кампачы|Warehouse keeper
+role_acc|Бухгалтер|Бухгалтер|Accountant
+role_rep|Представитель точки|Түйүндүн өкүлү|Location representative
+newUser|Новый пользователь|Жаңы колдонуучу|New user
+mainPoint|Основная точка|Негизги түйүн|Main location
+pt_main|Главная точка|Башкы түйүн|Main location
+pt_alamedin|Точка «Аламедин»|«Аламүдүн» түйүнү|Alamedin location
+pt_wh|Склад|Кампа|Warehouse
+pt_shop|Магазин|Дүкөн|Shop
+addr_demo|Учебный адрес 1|Окуу дареги 1|Sample address 1
+addr_demo2|Учебный адрес 2|Окуу дареги 2|Sample address 2
+addr_ala1|Бишкек, учебный адрес|Бишкек, окуу дареги|Bishkek, sample address
+addr_ala2|Аламедин, учебный адрес|Аламүдүн, окуу дареги|Alamedin, sample address
+hoursStd|Пн–Сб, 9:00–18:00|Дш–Иш, 9:00–18:00|Mon–Sat, 9:00–18:00
+act_ala|Кофе и товары для кофеен|Кофе жана кофекана товарлары|Coffee and supplies for coffee shops
+act_alas|Обслуживание оборудования|Жабдууларды тейлөө|Equipment servicing
+act_bpak|Бумажная упаковка оптом|Кагаз таңгактар дүңүнөн|Wholesale paper packaging
+act_chuy|Упаковка для общепита|Коомдук тамактануу үчүн таңгак|Food service packaging
+act_bakyt|Кофейня|Кофекана|Coffee shop
+act_nur|Продукты оптом|Азык-түлүк дүңүнөн|Wholesale food
+act_dan|Мука и крупы|Ун жана акшактар|Flour and grains
+act_sary|Мукомольное производство|Ун өндүрүү|Flour milling
+act_jol|Грузоперевозки по Бишкеку|Бишкек боюнча жүк ташуу|Cargo transport in Bishkek
+act_tez|Доставка грузов|Жүк жеткирүү|Freight delivery
+act_usta|Ремонт оборудования|Жабдууларды оңдоо|Equipment repair
+act_kurul|Стройматериалы|Курулуш материалдары|Building materials
+act_osh|Обжарка кофе|Кофе кууруу|Coffee roasting
+desc_ala|Поставляем кофе и упаковку кофейням Бишкека.|Бишкектеги кофеканаларга кофе жана таңгак жеткиребиз.|We supply coffee and packaging to Bishkek coffee shops.
+desc_bpak|Бумажные стаканы, крышки и коробки со склада в Бишкеке.|Бишкектеги кампадан кагаз стакандар, капкактар жана кутулар.|Paper cups, lids and boxes from a Bishkek warehouse.
+desc_chuy|Упаковка для кафе и магазинов.|Кафе жана дүкөндөр үчүн таңгак.|Packaging for cafes and shops.
+cups250|Бумажные стаканы|Кагаз стакандар|Paper cups
+ml|250 мл|250 мл|250 ml
+cups350|Бумажные стаканы 350 мл|Кагаз стакандар 350 мл|Paper cups 350 ml
+flour|Мука высшего сорта|Жогорку сорттогу ун|Premium flour
+lids|Крышки для стаканов|Стакан капкактары|Cup lids
+bags|Крафт-пакеты|Крафт пакеттер|Kraft bags
+beans|Кофе в зёрнах|Дан кофе|Coffee beans
+beansGreen|Зелёный кофе|Жашыл кофе|Green coffee
+napkins|Салфетки|Салфеткалар|Napkins
+holders|Держатели для стаканов|Стакан кармагычтар|Cup sleeves
+haul|Перевозка по Бишкеку|Бишкек боюнча ташуу|Transport in Bishkek
+repair|Ремонт кофемашин|Кофе машиналарын оңдоо|Coffee machine repair
+cement|Цемент|Цемент|Cement
+sugar|Сахар|Кант|Sugar
+ch_of1|250 мл, однослойные, белые|250 мл, бир катмарлуу, ак|250 ml, single wall, white
+ch_of2|250 мл, однослойные, белые|250 мл, бир катмарлуу, ак|250 ml, single wall, white
+ch_of3|Мешок 25 кг|25 кг кап|25 kg bag
+ch_of4|Мешок 15 кг|15 кг кап|15 kg bag
+ch_of5|Мешок 50 кг|50 кг кап|50 kg bag
+ch_of6|Диаметр 80 мм, белые|Диаметри 80 мм, ак|80 mm, white
+ch_of7|С плоским дном, 24 × 12 × 32 см|Түбү жалпак, 24 × 12 × 32 см|Flat bottom, 24 × 12 × 32 cm
+ch_of8|Арабика, средняя обжарка|Арабика, орточо куурулган|Arabica, medium roast
+ch_of9|Смесь для эспрессо|Эспрессо үчүн аралашма|Espresso blend
+ch_of10|Фургон до 1,5 т|1,5 тоннага чейинки фургон|Van up to 1.5 t
+ch_of11|Цена зависит от маршрута и веса|Баасы багытка жана салмакка жараша|Price depends on route and weight
+ch_of12|Диагностика и ремонт на месте|Жеринде текшерүү жана оңдоо|On-site diagnosis and repair
+ch_of13|М400, мешок 50 кг|М400, 50 кг кап|M400, 50 kg bag
+ch_of14|Мешок 50 кг|50 кг кап|50 kg bag
+ch_of15|Картон, под стакан 250 мл|Картон, 250 мл стаканга|Cardboard, for 250 ml cups
+zone_bishkek|Бишкек и пригород|Бишкек жана чет жакасы|Bishkek and suburbs
+zone_kg|Весь Кыргызстан|Бүт Кыргызстан|All of Kyrgyzstan
+zone_haul|В пределах Бишкека|Бишкектин ичинде|Within Bishkek
+lim_haul|До 1,5 т, погрузка силами заказчика|1,5 тоннага чейин, жүктөө кардардын күчү менен|Up to 1.5 t, loading by the client
+lim_haul2|До 5 т|5 тоннага чейин|Up to 5 t
+lim_repair|Запчасти оплачиваются отдельно|Тетиктер өзүнчө төлөнөт|Parts are paid separately
+basisTransfer|Банковский перевод|Банк аркылуу которуу|Bank transfer
+seg_cafe|Кофейни|Кофеканалар|Coffee shops
+seg_shop|Магазины|Дүкөндөр|Shops
+seg_rest|Рестораны|Ресторандар|Restaurants
+seg_sup|Поставщики|Жеткирүүчүлөр|Suppliers
+note_bakyt|Любят среднюю обжарку, заказывают раз в месяц.|Орточо куурулганды жакшы көрүшөт, айына бир буйрутма беришет.|They like medium roast and order once a month.
+note_bpak|Просить доставку до обеда.|Түшкө чейин жеткирүүнү сурануу.|Ask for delivery before noon.
+note_priv|Постоянный покупатель, скидок не обещали.|Туруктуу сатып алуучу, арзандатуу убада кылынган эмес.|Regular buyer, no discount promised.
+rq_haul|Забрать 20 коробок со склада поставщика.|Жеткирүүчүнүн кампасынан 20 куту алуу.|Pick up 20 boxes from the supplier's warehouse.
+rq_lids|Под стаканы 250 мл.|250 мл стакандарга.|For 250 ml cups.
+rp_jol|Заберём утром, погрузка около часа.|Эртең менен алабыз, жүктөө бир саатка жакын.|We can pick up in the morning, loading takes about an hour.
+ms1|Добрый день! Нужны стаканы 250 мл, 6 000 штук. Успеете к 25 декабря?|Саламатсызбы! 250 мл стакан керек, 6 000 даана. 25-декабрга үлгүрөсүзбү?|Hello! We need 6,000 cups of 250 ml. Can you deliver by 25 December?
+ms2|Да, привезём 25 декабря до обеда. Доставка включена.|Ооба, 25-декабрда түшкө чейин алып барабыз. Жеткирүү баага кирет.|Yes, we will deliver on 25 December before noon. Delivery is included.
+ms3|Здравствуйте! Отправили заказ на 50 кг. Обжарка средняя, как в прошлый раз.|Саламатсызбы! 50 кг буйрутма жибердик. Орточо куурулган, мурдагыдай.|Hello! We have ordered 50 kg. Medium roast, as before.
+ms4|Можем взять рейс 27 декабря утром.|27-декабрда эртең менен каттай алабыз.|We can take this trip on the morning of 27 December.
+tk1|Отправить предложение по кофе|Кофе боюнча сунуш жөнөтүү|Send the coffee offer
+tk2|Уточнить объём на январь|Январга көлөмүн тактоо|Confirm the January volume
+tk3|Предложить повторный заказ|Кайра буйрутма сунуштоо|Offer a repeat order
+wh_main|Основной склад|Негизги кампа|Main warehouse
+wh_alamedin|Склад «Аламедин»|«Аламүдүн» кампасы|Alamedin warehouse
+basis_buy|Цена последней закупки|Акыркы сатып алуу баасы|Last purchase price
+basis_import|Из файла импорта|Импорт файлынан|From the import file
+tq_brand|Подтвердить бренд «Тоо Пак»|«Тоо Пак» брендин ырастоо|Confirm the Too Pak brand
+tq_dup|Похоже на повтор предложения со стаканами|Стакандар боюнча кайталанган сунушка окшош|This looks like a duplicate cup offer
+tq_spam|Компания рассылает одинаковые сообщения|Компания бирдей билдирүүлөрдү таратууда|This company sends identical messages
+tq_idea|Показывать остаток прямо в карточке заказа|Калдыкты буйрутманын өзүндө көрсөтүү|Show stock right in the order card
+tq_idea_ans|Спасибо, изучаем, как это сделать без лишних шагов.|Рахмат, ашыкча кадамсыз кантип жасоону карап жатабыз.|Thank you, we are looking at how to do this simply.
+tq_support|Как поменять телефон в профиле компании?|Компаниянын профилиндеги телефонду кантип алмаштырам?|How do I change the phone in the company profile?
+file_tm|Свидетельство-образец.pdf|Күбөлүк-үлгү.pdf|Sample-certificate.pdf
+rel1|Четыре раздела: Главная, Рынок, Бизнес и Чаты|Төрт бөлүм: Башкы бет, Базар, Бизнес жана Чаттар|Four sections: Home, Market, Business and Chats
+rel2|Частичная приёмка и согласование остатка|Бөлүп кабыл алуу жана калдыкты макулдашуу|Partial receipt and agreeing the rest
+rel3|Склад, документы и расчёты в одной связке|Кампа, документтер жана эсептешүү бири-бирине байланган|Stock, documents and payments linked together
+rel4|Мелкие исправления интерфейса|Интерфейстеги майда оңдоолор|Small interface fixes

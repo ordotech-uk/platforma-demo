@@ -1,0 +1,318 @@
+sales|Продажи|Сатуу|Sales
+buys|Закупки|Сатып алуу|Purchases
+inWork|В работе: {n}|Иште: {n}|In progress: {n}
+offersD|Товары и услуги на рынке|Базардагы товарлар жана кызматтар|Goods and services in the Market
+partners|Клиенты и поставщики|Кардарлар жана жеткирүүчүлөр|Clients and suppliers
+partnersD|Контакты, история, воронка|Байланыштар, тарых, воронка|Contacts, history, pipeline
+tasks|Задачи|Тапшырмалар|Tasks
+tasksN|Открытых: {n}|Ачык: {n}|Open: {n}
+tasksD|Сроки и напоминания|Мөөнөттөр жана эскертүүлөр|Dates and reminders
+stock|Склад|Кампа|Stock
+stockD|Остатки, резерв, движения|Калдыктар, резерв, кыймылдар|Stock, reserve, movements
+stockOffS|Выключен|Өчүрүлгөн|Off
+lowN|Низкий остаток: {n}|Калдык аз: {n}|Low stock: {n}
+docsD|Счета, накладные, акты|Эсептер, жүк кагаздары, актылар|Invoices, waybills, acts
+money|Расчёты|Эсептешүү|Payments
+moneyD|Нам {a}, мы {b}|Бизге {a}, биз {b}|To us {a}, by us {b}
+reports|Обзор и отчёты|Көрүнүш жана отчёттор|Overview and reports
+reportsD|Динамика, товары, партнёры|Динамика, товарлар, өнөктөштөр|Trends, goods, partners
+team|Команда|Команда|Team
+teamD|Сотрудников: {n}|Кызматкерлер: {n}|People: {n}
+firm|Компания|Компания|Company
+firmD|Профиль, точки, бренды, настройки|Профиль, түйүндөр, бренддер, жөндөөлөр|Profile, locations, brands, settings
+noDeals|Записей нет|Жазуу жок|No records
+noBuysX|Выберите предложение на рынке или добавьте закупку у своего поставщика.|Базардан сунуш тандаңыз же өз жеткирүүчүңүздөн сатып алууну кошуңуз.|Choose an offer in the Market or add a purchase from your own supplier.
+noSalesX|Заказы с рынка появятся здесь сами. Свою продажу можно добавить вручную.|Базардан буйрутмалар өзү чыгат. Өз сатууңузду кол менен кошсоңуз болот.|Market orders appear here on their own. You can add your own sale.
+addBuy|Добавить закупку|Сатып алууну кошуу|Add a purchase
+addSale|Добавить продажу|Сатууну кошуу|Add a sale
+dl_act|В работе|Иште|In progress
+dl_closed|Завершённые|Аяктаган|Finished
+findDeal|Поиск|Издөө|Search
+findDealPh|Номер, партнёр или товар|Номер, өнөктөш же товар|Number, partner or goods
+number|Номер|Номери|Number
+partner|Партнёр|Өнөктөш|Partner
+orderSum|Сумма заказа|Буйрутма суммасы|Order amount
+manualX|Запись видит только ваша компания. На рынке она не появится.|Жазууну сиздин компания гана көрөт. Базарда чыкпайт.|Only your company sees this. It will not appear in the Market.
+newPartner|Новый партнёр|Жаңы өнөктөш|New partner
+partnerName|Название или имя|Аталышы же аты|Name
+whatDeal|Товар или услуга|Товар же кызмат|Goods or service
+priceUnit|Цена за единицу, сом|Бирдин баасы, сом|Unit price, KGS
+alreadyPaid|Уже оплачено, сом|Төлөнгөнү, сом|Already paid, KGS
+gotIt|Уже получили|Алганбыз|Already received
+gaveIt|Уже передали клиенту|Кардарга бердик|Already handed over
+manual|Вручную|Кол менен|Manual
+sg_new|Новый контакт|Жаңы байланыш|New contact
+sg_talk|Обсуждение|Талкуу|In discussion
+sg_offer|Предложение|Сунуш|Offer sent
+sg_order|Заказ|Буйрутма|Order
+sg_done|Исполнено|Аткарылды|Completed
+sg_no|Отказ|Баш тартуу|Lost
+noPartners|Никого не нашлось|Эч ким табылган жок|No one found
+noPartnersX|Измените поиск или добавьте партнёра.|Издөөнү өзгөртүңүз же өнөктөш кошуңуз.|Change the search or add a partner.
+partnersN|Карточек: {n}|Карточкалар: {n}|Records: {n}
+ownOnly|Показаны только ваши партнёры|Сиздин өнөктөштөр гана көрсөтүлдү|Only your partners are shown
+import|Импорт|Импорт|Import
+clients|Клиенты|Кардарлар|Clients
+suppliers|Поставщики|Жеткирүүчүлөр|Suppliers
+funnel|Воронка|Воронка|Pipeline
+findPartner|Поиск|Издөө|Search
+findPartnerPh|Название или телефон|Аталышы же телефону|Name or phone
+segment|Сегмент|Сегмент|Segment
+owner_|Ответственный|Жооптуу|Responsible
+contact|Контакт|Байланыш|Contact
+linked|Профиль связан|Профиль байланган|Profile linked
+closedP|Виден только вашей компании|Сиздин компанияга гана көрүнөт|Only your company sees this
+publicP|Публичный профиль|Ачык профиль|Public profile
+contacts|Контакты|Байланыштар|Contacts
+stage_|Этап|Баскыч|Stage
+source|Источник|Булагы|Source
+requisites|Реквизиты|Реквизиттер|Requisites
+notFilled|Не заполнено|Толтурулган эмес|Not filled in
+changeStage|Сменить этап|Баскычты алмаштыруу|Change stage
+stageSet|Этап: {s}|Баскыч: {s}|Stage: {s}
+inviteP|Пригласить в Platforma|Platforma'га чакыруу|Invite to Platforma
+invitePX|По желанию. Прежние записи и заметки партнёр не увидит.|Каалооңузга жараша. Мурунку жазууларды жана белгилерди өнөктөш көрбөйт.|Optional. The partner will not see earlier records or notes.
+inviteMade|Код для партнёра: {c}. В демо он никуда не отправляется.|Өнөктөш үчүн код: {c}. Демодо ал эч жакка жөнөтүлбөйт.|Code for the partner: {c}. The demo does not send it anywhere.
+linkWait|Ждём подтверждения: {c}|Ырастоо күтүлүүдө: {c}|Waiting for confirmation: {c}
+makeInvite|Создать приглашение|Чакыруу түзүү|Create an invitation
+linkP|Связать с профилем|Профиль менен байлоо|Link to a profile
+linkPX|Компания подтвердит связь сама. Ваша история и заметки останутся закрытыми.|Компания байланышты өзү ырастайт. Тарыхыңыз жана белгилериңиз жабык калат.|The company confirms the link. Your history and notes stay private.
+linkSent|Запрос на связь отправлен|Байланыш суроосу жөнөтүлдү|Link request sent
+linkDone|Связь подтверждена|Байланыш ырасталды|Link confirmed
+linkReqH|Запрос на связь|Байланыш суроосу|Link request
+linkReqX|{c} ведут сделки с вами вручную и хотят связать карточку с вашим профилем. Их записи и заметки вы не увидите.|{c} сиз менен бүтүмдөрдү кол менен жүргүзөт жана карточканы профилиңизге байлагысы келет. Алардын жазууларын көрбөйсүз.|{c} keeps deals with you manually and wants to link the record to your profile. You will not see their records or notes.
+privNotes|Внутренние заметки|Ички белгилер|Internal notes
+noNotes|Заметок нет|Белги жок|No notes
+newNote|Новая заметка|Жаңы белги|New note
+privX|Заметки видят только сотрудники вашей компании с доступом к партнёрам.|Белгилерди өнөктөштөргө уруксаты бар кызматкерлериңиз гана көрөт.|Only your colleagues with access to partners see these notes.
+salesSum|Продано|Сатылды|Sold
+buysSum|Закуплено|Сатып алынды|Bought
+noTasks|Задач нет|Тапшырма жок|No tasks
+noTasksX|Добавьте напоминание о звонке, оплате или повторном заказе.|Чалуу, төлөм же кайра буйрутма тууралуу эскертүү кошуңуз.|Add a reminder for a call, payment or repeat order.
+addTask|Добавить задачу|Тапшырма кошуу|Add a task
+dealsH|Сделки|Бүтүмдөр|Deals
+roleL|Роль|Ролу|Role
+newSeg|Новый сегмент|Жаңы сегмент|New segment
+markDone|Выполнено|Аткарылды|Done
+soon|Скоро срок|Мөөнөт жакын|Due soon
+tk_open|Открытые|Ачык|Open
+tk_done|Выполненные|Аткарылган|Done
+whatDo|Что сделать|Эмне кылуу керек|What to do
+dueT|Срок|Мөөнөтү|Due date
+noPartner|Без партнёра|Өнөктөшсүз|No partner
+repSale|Повторная продажа|Кайра сатуу|Repeat sale
+impStock|Импорт остатков|Калдыктарды импорттоо|Import stock
+impCrm|Импорт партнёров|Өнөктөштөрдү импорттоо|Import partners
+impX|Сначала покажем строки, затем вы решите, что добавить. Файл .xlsx или .csv.|Адегенде саптарды көрсөтөбүз, анан эмнени кошууну чечесиз. .xlsx же .csv файлы.|We show the rows first, then you decide what to add. An .xlsx or .csv file.
+impTpl|Скачать шаблон|Үлгүнү жүктөп алуу|Download template
+impDemo|Подставить пример|Мисал коюу|Use an example
+imp_new|Добавим|Кошобуз|Will be added
+imp_dup|Дубль|Кайталанган|Duplicate
+imp_bad|Нет нужных данных|Керектүү маалымат жок|Missing data
+imp_unit|Другая единица|Башка өлчөм|Different unit
+impAdd|Добавить строк: {n}|Сап кошуу: {n}|Add rows: {n}
+impNone|Добавлять нечего.|Кошо турган эч нерсе жок.|Nothing to add.
+imported|Добавлено строк: {n}|Кошулган саптар: {n}|Rows added: {n}
+minStock|Минимальный остаток|Эң аз калдык|Minimum stock
+cost|Стоимость|Баасы|Cost
+stockOffH|Склад выключен|Кампа өчүрүлгөн|Stock tracking is off
+stockOffX|Заказы работают и без него. Включите, если хотите видеть остатки и резерв.|Буйрутмалар ансыз да иштейт. Калдыктарды жана резервди көргүңүз келсе, күйгүзүңүз.|Orders work without it. Turn it on to see stock and reserves.
+stockOn|Включить склад|Кампаны күйгүзүү|Turn on stock
+stockIsOn|Склад включён|Кампа күйгүзүлдү|Stock is on
+stockIsOff|Склад выключен, записи сохранены|Кампа өчүрүлдү, жазуулар сакталды|Stock is off, records are kept
+op_in|Поступление|Кириш|Goods in
+op_out|Списание|Чыгаруу|Write-off
+op_move|Перемещение|Которуу|Transfer
+op_inv|Инвентаризация|Инвентаризация|Stocktake
+op_corr|Корректировка|Оңдоо|Correction
+op_inX|Запишите, что пришло не по заказу. Поставки по заказам приходят из приёмки.|Буйрутмадан тышкары келгенди жазыңыз. Буйрутма боюнча келгени кабыл алуудан кирет.|Record goods that came outside an order. Order deliveries come from receiving.
+op_outX|Укажите причину, она останется в истории.|Себебин көрсөтүңүз, ал тарыхта калат.|Give a reason, it stays in the history.
+op_moveX|Общий запас компании не изменится.|Компаниянын жалпы калдыгы өзгөрбөйт.|The company total does not change.
+op_invX|Впишите фактическое количество. Разницу запишем отдельным движением.|Чыныгы санын жазыңыз. Айырманы өзүнчө кыймыл катары жазабыз.|Enter the real count. The difference is recorded as a separate movement.
+opGo_in|Записать поступление|Киришти жазуу|Record goods in
+opGo_out|Списать|Чыгаруу|Write off
+opGo_move|Переместить|Которуу|Transfer
+opGo_inv|Сохранить пересчёт|Кайра эсепти сактоо|Save the count
+opConfirm|Количество изменится сразу после подтверждения.|Саны ырасталгандан кийин дароо өзгөрөт.|Quantities change as soon as you confirm.
+opDone|Движение записано|Кыймыл жазылды|Movement recorded
+wo_broken|Повреждено|Бузулган|Damaged
+wo_expired|Истёк срок|Мөөнөтү өткөн|Expired
+wo_own|На свои нужды|Өз муктаждыгына|Own use
+wo_lost|Недостача|Кем чыгуу|Missing
+templates|Шаблоны|Үлгүлөр|Templates
+newItem|Новая позиция|Жаңы товар|New item
+moves|История движений|Кыймылдардын тарыхы|Movements
+movesX|Ошибки исправляются отдельной связанной записью.|Каталар өзүнчө байланышкан жазуу менен оңдолот.|Mistakes are corrected with a separate linked record.
+allWh|Все склады|Бардык кампалар|All warehouses
+onHand|На складе|Кампада|In stock
+reserve|В резерве|Резервде|Reserved
+avail_|Доступно|Жеткиликтүү|Available
+toGet|К получению|Күтүлүүдө|Incoming
+lowS|Меньше минимума {q}|Эң азынан төмөн {q}|Below the minimum of {q}
+noItems|Номенклатура пуста|Тизме бош|No items yet
+noItemsX|Добавьте первую позицию или загрузите Excel.|Биринчи товарды кошуңуз же Excel жүктөңүз.|Add the first item or import Excel.
+stockRule|Доступно — это остаток минус резерв. Ожидаемые поставки считаем отдельно.|Жеткиликтүү — калдык минус резерв. Күтүлгөн жеткирүүлөр өзүнчө эсептелет.|Available is stock minus reserve. Expected deliveries are counted separately.
+mv_open|Начальный остаток|Баштапкы калдык|Opening stock
+mv_ship|Отгрузка|Жөнөтүү|Shipped
+mv_recv|Приёмка|Кабыл алуу|Received
+mv_in|Поступление|Кириш|Goods in
+mv_out|Списание|Чыгаруу|Write-off
+mv_move|Перемещение|Которуу|Transfer
+mv_inv|Инвентаризация|Инвентаризация|Stocktake
+mv_corr|Корректировка|Оңдоо|Correction
+mv_import|Импорт|Импорт|Import
+byWh|По складам|Кампалар боюнча|By warehouse
+costUnit|За единицу, сом|Бирдиги үчүн, сом|Per unit, KGS
+costSum|Стоимость остатка|Калдыктын баасы|Stock value
+costBasis|Основание стоимости|Баанын негизи|Basis for the cost
+costBasisH|Например, счёт поставщика|Мисалы, жеткирүүчүнүн эсеби|For example, a supplier invoice
+noMoves|Движений нет|Кыймыл жок|No movements
+fromWh|Откуда|Кайдан|From
+toWh|Куда|Кайда|To
+tplName|Сохранить как шаблон|Үлгү катары сактоо|Save as a template
+tplHint|Название, если операция повторяется|Операция кайталанса, аталышы|A name, if you repeat this operation
+tplX|Готовые наборы позиций для повторяющихся операций.|Кайталануучу операциялар үчүн даяр топтомдор.|Ready sets for repeated operations.
+linesN|Позиций: {n}|Саптар: {n}|Lines: {n}
+noTpl|Шаблонов нет|Үлгү жок|No templates
+noTplX|Дайте название операции при сохранении, и она появится здесь.|Сактоодо операцияга ат бериңиз, ошондо бул жерден чыгат.|Name an operation when saving it and it will appear here.
+corrX|Плюс добавляет, минус уменьшает.|Плюс кошот, минус азайтат.|Plus adds, minus takes away.
+corrQ|Изменение|Өзгөртүү|Change
+rightQty|Верное количество|Туура саны|Correct quantity
+mfixX|Было записано {q}. Добавим связанную корректировку.|{q} деп жазылган. Байланышкан оңдоо кошобуз.|{q} was recorded. A linked correction will be added.
+fixOf|Исправление предыдущей записи|Мурунку жазууну оңдоо|Correction of an earlier record
+dt_offer|Коммерческое предложение|Коммерциялык сунуш|Commercial offer
+dt_invoice|Счёт|Эсеп|Invoice
+dt_waybill|Накладная|Жүк кагазы|Waybill
+dt_act|Акт выполненных работ|Аткарылган иштердин актысы|Act of completed work
+dt_recon|Акт сверки|Салыштыруу актысы|Reconciliation act
+dt_contract|Договор|Келишим|Contract
+dt_file|Файл|Файл|File
+dtx_offer|Цена и условия для клиента|Кардар үчүн баа жана шарттар|Price and terms for a client
+dtx_invoice|Что и сколько оплатить|Эмнеге канча төлөө|What to pay and how much
+dtx_waybill|Что передали со склада|Кампадан эмне берилди|What left the warehouse
+dtx_act|Подтверждает выполненную услугу|Аткарылган кызматты ырастайт|Confirms a completed service
+dtx_recon|Принято, оплачено и остаток|Кабыл алынды, төлөндү жана калдык|Accepted, paid and left
+dtx_contract|Предмет и стороны, проверьте с юристом|Предмети жана тараптары, юрист менен текшериңиз|Subject and parties, check with a lawyer
+inArch|В архиве|Архивде|Archived
+noDocsX|Создайте документ по шаблону или загрузите файл.|Үлгү боюнча документ түзүңүз же файл жүктөңүз.|Create a document from a template or upload a file.
+docsX|Документ не меняет склад, оплату или приёмку.|Документ кампаны, төлөмдү же кабыл алууну өзгөртпөйт.|A document does not change stock, payments or receipts.
+dc_act|Действующие|Колдонуудагы|Current
+dc_arch|Архив|Архив|Archive
+findDoc|Поиск|Издөө|Search
+findDocPh|Номер, партнёр или заказ|Номер, өнөктөш же буйрутма|Number, partner or order
+docType|Тип|Түрү|Type
+dateFrom|С даты|Күндөн баштап|From date
+sample|Образец из демо Platforma|Platforma демосунан үлгү|Sample from the Platforma demo
+sampleNote|Документ создан в демо и не подписан. Данные вымышлены.|Документ демодо түзүлгөн, кол коюлган эмес. Маалымат ойдон чыгарылган.|Created in the demo and not signed. The data is fictional.
+versionN|Версия {n}|{n}-версия|Version {n}
+dFrom|От кого|Кимден|From
+dTo|Кому|Кимге|To
+noReq|нет реквизитов|реквизиттер жок|no requisites
+subject|Предмет|Предмети|Subject
+getPdf|Скачать PDF|PDF жүктөп алуу|Download PDF
+getXls|Скачать Excel|Excel жүктөп алуу|Download Excel
+newVer|Новая версия|Жаңы версия|New version
+sendTo|Отправить: {c}|Жөнөтүү: {c}|Send to {c}
+sendExt|Партнёр не в Platforma. Скачайте файл и передайте его сами.|Өнөктөш Platforma'да жок. Файлды жүктөп алып, өзүңүз бериңиз.|This partner is not on Platforma. Download the file and pass it on yourself.
+sentTo|Получили: {c}|Алгандар: {c}|Received by: {c}
+gotFrom|Документ прислали {c}|Документти {c} жөнөттү|Sent by {c}
+unArch|Вернуть из архива|Архивден кайтаруу|Restore
+toArch|В архив|Архивге|Archive
+archived|Документ в архиве|Документ архивде|Document archived
+unarchived|Документ возвращён|Документ кайтарылды|Document restored
+docRule|Отправка внутри Platforma не означает подписание, оплату или передачу государству.|Platforma ичинде жөнөтүү кол коюуну, төлөөнү же мамлекетке берүүнү билдирбейт.|Sending inside Platforma does not mean signing, paying or filing with the state.
+saveDoc|Сохранить документ|Документти сактоо|Save document
+docSaved|Документ сохранён|Документ сакталды|Document saved
+docSent|Документ передан партнёру в Platforma|Документ Platforma ичинде өнөктөшкө берилди|Document sent to the partner in Platforma
+docEditX|Данные подставлены из сделки. Проверьте и дополните пропуски.|Маалымат бүтүмдөн коюлду. Текшерип, бош жерлерин толтуруңуз.|Filled in from the deal. Check it and complete what is missing.
+pickP|Выберите партнёра|Өнөктөштү тандаңыз|Choose a partner
+noOrder|Без заказа|Буйрутмасыз|No order
+reqOf|Реквизиты партнёра|Өнөктөштүн реквизиттери|Partner requisites
+addLine|Добавить строку|Сап кошуу|Add a line
+newDocX|Выберите шаблон. Поля заполнятся из доступных данных.|Үлгүнү тандаңыз. Талаалар жеткиликтүү маалыматтан толтурулат.|Choose a template. Fields are filled in from your data.
+uploadX|Файл хранится в этом демо и никуда не отправляется.|Файл ушул демодо сакталат жана эч жакка жөнөтүлбөйт.|The file stays in this demo and is not sent anywhere.
+contractText|Поставка товаров по отдельным заказам. Срок и порядок оплаты согласуют стороны.|Өзүнчө буйрутмалар боюнча товар жеткирүү. Төлөм мөөнөтүн жана тартибин тараптар макулдашат.|Supply of goods under separate orders. The parties agree payment terms.
+till|до {d}|{d} чейин|by {d}
+onlyLate|Только просроченные|Мөөнөтү өткөндөр гана|Overdue only
+pays|Оплаты|Төлөмдөр|Payments
+calendar|Календарь|Календарь|Calendar
+lateSum|Просрочено {s}|Мөөнөтү өткөнү {s}|Overdue {s}
+moneyX|Деньги проходят вне Platforma. Здесь только учёт.|Акча Platforma'дан тышкары өтөт. Бул жерде эсеп гана.|Money moves outside Platforma. This is only a record.
+prevM|Предыдущий месяц|Мурунку ай|Previous month
+nextM|Следующий месяц|Кийинки ай|Next month
+wdays|Пн Вт Ср Чт Пт Сб Вс|Дш Ше Шр Бш Жм Иш Жк|Mo Tu We Th Fr Sa Su
+calNone|В этом месяце сроков оплаты нет.|Бул айда төлөм мөөнөтү жок.|No payments due this month.
+side_|Сторона|Тарап|Side
+reportsX|Каждую сумму можно раскрыть до операции.|Ар бир сумманы операцияга чейин ачса болот.|Every amount opens down to the record.
+notProfit|Разница продаж и закупок не равна прибыли: здесь нет расходов, налогов и изменения запасов.|Сатуу менен сатып алуунун айырмасы пайда эмес: чыгымдар, салыктар жана запастын өзгөрүшү кирбейт.|Sales minus purchases is not profit: costs, taxes and stock changes are not included.
+expSales|Продажи в Excel|Сатуу Excel'ге|Sales to Excel
+expBuys|Закупки в Excel|Сатып алуу Excel'ге|Purchases to Excel
+allPoints|Все точки|Бардык түйүндөр|All locations
+revoked|Доступ отозван|Уруксат алынды|Access revoked
+members|Сотрудники|Кызматкерлер|People
+invites|Приглашения|Чакыруулар|Invitations
+roles|Роли|Ролдор|Roles
+invite|Пригласить|Чакыруу|Invite
+newRole|Новая роль|Жаңы роль|New role
+permsN|Прав: {n}|Укуктар: {n}|Permissions: {n}
+noInv|Приглашений нет.|Чакыруу жок.|No invitations.
+iv_sent|Действует|Жарактуу|Active
+iv_expired|Истекло|Мөөнөтү бүттү|Expired
+iv_revoked|Отозвано|Кайтарылды|Revoked
+iv_used|Использовано|Колдонулду|Used
+access|Доступ и выгрузка|Уруксат жана чыгаруу|Access and export
+pm_buy.view|Видеть закупки|Сатып алууну көрүү|See purchases
+pm_buy.create|Создавать заявки и закупки|Суроо-талап жана сатып алуу түзүү|Create requests and purchases
+pm_buy.approve|Согласовывать закупки|Сатып алууну макулдашуу|Approve purchases
+pm_sell.view|Видеть продажи и запросы|Сатууну жана суроо-талаптарды көрүү|See sales and requests
+pm_sell.edit|Отвечать и подтверждать заказы|Жооп берүү жана буйрутма ырастоо|Reply and confirm orders
+pm_catalog.edit|Менять предложения|Сунуштарды өзгөртүү|Edit offers
+pm_stock.view|Видеть склад|Кампаны көрүү|See stock
+pm_stock.move|Проводить приёмку и движения|Кабыл алуу жана кыймылдар|Receive goods and move stock
+pm_docs.view|Видеть документы|Документтерди көрүү|See documents
+pm_docs.edit|Создавать документы|Документ түзүү|Create documents
+pm_pay.view|Видеть расчёты|Эсептешүүнү көрүү|See payments
+pm_pay.mark|Отмечать оплату|Төлөмдү белгилөө|Record payments
+pm_crm.view|Видеть своих партнёров|Өз өнөктөштөрүн көрүү|See own partners
+pm_crm.edit|Менять карточки партнёров|Өнөктөш карточкаларын өзгөртүү|Edit partner records
+pm_crm.all|Видеть всех партнёров|Бардык өнөктөштөрдү көрүү|See all partners
+pm_export|Выгружать данные|Маалыматты чыгаруу|Export data
+pm_team.manage|Управлять командой|Команданы башкаруу|Manage the team
+pm_company.edit|Менять компанию|Компанияны өзгөртүү|Edit the company
+ownerFix|У владельца всегда полный доступ.|Ээсинде дайыма толук уруксат бар.|The owner always has full access.
+roleX|Права действуют только в точках, назначенных сотруднику.|Укуктар кызматкерге берилген түйүндөрдө гана иштейт.|Permissions apply only in the locations assigned to the person.
+roleName|Название роли|Ролдун аталышы|Role name
+roleNow|Изменения действуют сразу, в том числе в открытых карточках.|Өзгөртүүлөр дароо иштейт, ачык карточкаларда да.|Changes apply at once, including in open records.
+accessBack|Доступ возвращён|Уруксат кайтарылды|Access restored
+accessOff|Доступ отозван, история сохранена|Уруксат алынды, тарыхы сакталды|Access revoked, history kept
+invRevoked|Приглашение отозвано|Чакыруу кайтарылды|Invitation revoked
+revoke|Отозвать доступ|Уруксатты алуу|Revoke access
+giveBack|Вернуть доступ|Уруксатты кайтаруу|Restore access
+revokeX|После отзыва человек сразу теряет доступ. Его прошлые действия остаются в истории.|Уруксат алынгандан кийин адам дароо кире албай калат. Мурунку аракеттери тарыхта калат.|The person loses access at once. Their past actions stay in the history.
+inviteX|Человек увидит компанию, точку и роль до согласия.|Адам макул болгонго чейин компанияны, түйүндү жана ролду көрөт.|The person sees the company, location and role before accepting.
+phoneMail|Телефон или почта|Телефон же почта|Phone or email
+inviteReady|Приглашение готово|Чакыруу даяр|Invitation ready
+invMock|Макет: приглашение никуда не отправлено, код действует внутри демо.|Макет: чакыруу эч жакка жөнөтүлгөн жок, код демонун ичинде иштейт.|Mock-up: nothing was sent, the code works inside the demo.
+invTry|Войти по этому приглашению|Ушул чакыруу менен кирүү|Join with this invitation
+revokeInv|Отозвать приглашение|Чакырууну кайтаруу|Revoke invitation
+editProfile|Изменить профиль|Профилди өзгөртүү|Edit profile
+howSeen|Как видят другие|Башкалар кантип көрөт|How others see it
+hours|График|Иш убактысы|Hours
+routes|Направления доставки|Жеткирүү багыттары|Delivery routes
+tools|Инструменты|Куралдар|Tools
+stockSwX|Остатки, резерв и приёмка. Заказы работают и без склада.|Калдык, резерв жана кабыл алуу. Буйрутмалар кампасыз да иштейт.|Stock, reserve and receiving. Orders work without it.
+addPoint|Добавить точку|Түйүн кошуу|Add a location
+brands|Бренды|Бренддер|Brands
+noBrands|Брендов нет|Бренд жок|No brands
+addBrand|Добавить бренд|Бренд кошуу|Add a brand
+brandX|У каждого подтверждённого бренда своя витрина. Смена бренда не обнуляет историю компании.|Ар бир ырасталган брендин өз витринасы бар. Брендди алмаштыруу компаниянын тарыхын өчүрбөйт.|Each confirmed brand has its own storefront. Changing a brand does not reset the company history.
+brandNewX|Связь с брендом подтвердит оператор.|Бренд менен байланышты оператор ырастайт.|The operator will confirm your link to the brand.
+brandAsk|Подтвердить право на бренд|Брендге укукту ырастоо|Confirm the right to the brand
+brandSent|Бренд отправлен на проверку|Бренд текшерүүгө жөнөтүлдү|Brand sent for checking
+toCheck|Отправить на проверку|Текшерүүгө жөнөтүү|Send for checking
+renamed|Компания сменила название|Компания аталышын алмаштырды|The company changed its name
+renameH|Новое название уйдёт на проверку. История сохранится.|Жаңы аталыш текшерүүгө кетет. Тарыхы сакталат.|The new name will be checked. The history stays.
+descr|Описание|Сүрөттөмө|Description
+logoL|Логотип|Логотип|Logo
+optional|Все дополнительные поля по желанию.|Кошумча талаалар каалоо боюнча.|All extra fields are optional.
+address|Адрес|Дареги|Address

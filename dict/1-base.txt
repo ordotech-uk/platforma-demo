@@ -1,0 +1,322 @@
+som|сом|сом|KGS
+km|км|км|km
+u_pcs|шт.|даана|pcs
+u_kg|кг|кг|kg
+u_pack|уп.|таңгак|packs
+u_l|л|л|l
+u_m|м|м|m
+u_trip|рейс|каттам|trip
+u_hour|час|саат|hour
+u_job|услуга|кызмат|job
+noDate|без даты|күнү жок|no date
+wait|Подождите…|Күтө туруңуз…|Please wait…
+close|Закрыть|Жабуу|Close
+back|Назад|Артка|Back
+backEdit|Вернуться к правке|Оңдоого кайтуу|Back to editing
+next|Дальше|Андан ары|Next
+save|Сохранить|Сактоо|Save
+saved|Сохранено|Сакталды|Saved
+saveDraft|Сохранить черновик|Долбоор катары сактоо|Save draft
+draftSaved|Черновик сохранён|Долбоор сакталды|Draft saved
+send|Отправить|Жөнөтүү|Send
+sent|Отправлено|Жөнөтүлдү|Sent
+add|Добавить|Кошуу|Add
+edit|Изменить|Өзгөртүү|Edit
+remove|Убрать|Алып салуу|Remove
+cancel|Отмена|Жокко чыгаруу|Cancel
+confirm|Подтвердить|Ырастоо|Confirm
+open|Открыть|Ачуу|Open
+all|Все|Баары|All
+from|С|Башы|From
+to|По|Аягы|To
+show_|Показать|Көрсөтүү|Show
+showAll|Показать все: {n}|Баарын көрсөтүү: {n}|Show all: {n}
+attach|Приложить файл|Файл тиркөө|Attach a file
+status|Статус|Абалы|Status
+date|Дата|Күнү|Date
+sum|Сумма|Суммасы|Amount
+total|Итого|Жалпысы|Total
+reason|Причина|Себеби|Reason
+comment|Комментарий|Түшүндүрмө|Comment
+unread|Непрочитанное|Окула элек|Unread
+you|Вы|Сиз|You
+retry|Повторить|Кайталоо|Retry
+offline|Нет связи. Введённое сохранено, повторите отправку|Байланыш жок. Жазганыңыз сакталды, кайра жөнөтүңүз|No connection. Your input is saved, please try again
+failed|Не удалось сохранить. Данные на месте, попробуйте ещё раз|Сактоо мүмкүн болбоду. Маалымат ордунда, дагы аракет кылыңыз|Could not save. Your data is still here, please try again
+already|Это действие уже выполнено|Бул аракет мурда аткарылган|This has already been done
+noRight|У вас нет права на это действие|Бул аракетке укугуңуз жок|You do not have permission to do this
+noRightH|Раздел закрыт|Бөлүм жабык|This section is closed
+noRightX|Для вашей роли или точки доступ не открыт. Права меняет владелец компании.|Ролуңузга же түйүнүңүзгө уруксат берилген эмес. Укуктарды компаниянын ээси өзгөртөт.|Your role or location has no access. The company owner manages permissions.
+offH|Доступ отозван|Уруксат алынды|Access revoked
+offX|Владелец закрыл доступ к этой компании. История ваших действий сохранена.|Ээси бул компанияга уруксатты жапты. Аракеттериңиздин тарыхы сакталды.|The owner has closed your access to this company. Your action history is kept.
+gone|Запись недоступна|Жазуу жеткиликсиз|Not available
+goneX|Предложение снято или больше не публикуется. Прежние заказы сохранились.|Сунуш алынган же жарыяланбайт. Мурунку буйрутмалар сакталды.|The offer was withdrawn. Earlier orders are kept.
+fileReady|Файл готов: {f}|Файл даяр: {f}|File ready: {f}
+fileFail|Не удалось скачать файл|Файлды жүктөө мүмкүн болбоду|Could not download the file
+fileGone|Содержимое файла хранилось до обновления страницы. Приложите его снова|Файлдын мазмуну барак жаңырганга чейин сакталган. Аны кайра тиркеңиз|The file content was kept until the page reloaded. Please attach it again
+fileBig|Файл больше 20 МБ|Файл 20 МБдан чоң|The file is larger than 20 MB
+demo|Демо|Демо|Demo
+sections|Разделы|Бөлүмдөр|Sections
+home|Главная|Башкы бет|Home
+market|Рынок|Базар|Market
+biz|Бизнес|Бизнес|Business
+chats|Чаты|Чаттар|Chats
+menu|Меню|Меню|Menu
+notes|Уведомления|Билдирмелер|Notifications
+operator|Оператор Platforma|Platforma оператору|Platforma operator
+eyes|Посмотреть глазами: {n}|Анын көзү менен көрүү: {n}|View as: {n}
+asNow|Вы смотрите как {n}, {c}|Сиз {n}, {c} катары көрүп жатасыз|You are viewing as {n}, {c}
+asBack|Вернуться к владельцу|Ээсине кайтуу|Back to the owner
+lang|Язык|Тил|Language
+e_req|Заполните поле|Бул талааны толтуруңуз|Fill in this field
+e_num|Введите число больше нуля|Нөлдөн чоң сан жазыңыз|Enter a number above zero
+e_date|Выберите дату|Күндү тандаңыз|Choose a date
+e_past|Выберите сегодняшнюю или будущую дату|Бүгүнкү же келечектеги күндү тандаңыз|Choose today or a later date
+e_order|Конец периода раньше начала|Мезгилдин аягы башынан эрте|The end is before the start
+e_mail|Проверьте адрес почты|Почта дарегин текшериңиз|Check the email address
+e_phone|Проверьте номер телефона|Телефон номерин текшериңиз|Check the phone number
+e_code|Код не подошёл. Проверьте его или запросите новый|Код туура келген жок. Текшериңиз же жаңысын сураңыз|That code did not match. Check it or request a new one
+e_expired|Срок кода истёк. Запросите новый|Коддун мөөнөтү бүттү. Жаңысын сураңыз|The code has expired. Request a new one
+e_inn|ИНН состоит из 14 цифр|ИСН 14 цифрадан турат|The tax ID has 14 digits
+e_dup|Компания с этим ИНН уже есть. Вернитесь к поиску и запросите доступ|Мындай ИСНи бар компания катталган. Издөөгө кайтып, уруксат сураңыз|A company with this tax ID exists. Go back to search and request access
+e_inv|Приглашение не найдено|Чакыруу табылган жок|Invitation not found
+e_invOff|Владелец отозвал это приглашение. Попросите новое|Ээси бул чакырууну кайтарып алды. Жаңысын сураңыз|The owner revoked this invitation. Ask for a new one
+e_invOld|Срок приглашения истёк. Попросите новое|Чакыруунун мөөнөтү бүттү. Жаңысын сураңыз|This invitation has expired. Ask for a new one
+e_invUsed|Приглашение уже использовано|Чакыруу колдонулган|This invitation has already been used
+e_same|Такое название уже есть|Мындай аталыш бар|This name already exists
+e_more|Больше, чем доступно по заказу|Буйрутмадагыдан көп|More than the order allows
+e_stock|На этом складе столько нет|Бул кампада мынча жок|Not enough in this warehouse
+e_avail|Больше доступного остатка|Жеткиликтүү калдыктан көп|More than the available stock
+e_msg|Напишите сообщение или приложите файл|Билдирүү жазыңыз же файл тиркеңиз|Write a message or attach a file
+e_file|Приложите файл|Файл тиркеңиз|Attach a file
+e_reason|Укажите основание, его увидит пользователь|Негизин жазыңыз, аны колдонуучу көрөт|Give the reason, the user will see it
+e_overpay|Больше остатка по заказу|Буйрутманын калдыгынан көп|More than what is left on the order
+e_futurePay|Дата ещё не наступила|Бул күн келе элек|This date is in the future
+e_role|Отметьте, клиент это или поставщик|Кардарбы же жеткирүүчүбү, белгилеңиз|Mark as a client or a supplier
+e_dupPartner|Такой партнёр уже есть в базе|Мындай өнөктөш базада бар|This partner is already in your list
+e_to|Выберите получателя|Алуучуну тандаңыз|Choose a recipient
+e_replyLate|Срок ответа должен быть не позже срока поставки|Жооп мөөнөтү жеткирүүдөн кеч болбошу керек|The reply date must be before the delivery date
+e_noLines|Укажите количество хотя бы в одной строке|Жок дегенде бир сапка санын жазыңыз|Enter a quantity in at least one line
+e_sameWh|Выберите разные склады|Ар башка кампаларды тандаңыз|Choose two different warehouses
+e_basis|Для стоимости нужно основание|Баага негиз керек|A cost needs a basis
+e_lines|Проверьте позиции: название, количество и цену|Саптарды текшериңиз: аталышы, саны жана баасы|Check the lines: name, quantity and price
+e_lastOwner|В компании должен остаться хотя бы один владелец|Компанияда жок дегенде бир ээси калышы керек|The company needs at least one owner
+e_point|Выберите хотя бы одну точку|Жок дегенде бир түйүн тандаңыз|Choose at least one location
+e_impEmpty|В файле нет строк с данными|Файлда маалымат саптары жок|The file has no data rows
+e_impFile|Не удалось прочитать файл. Подойдут .xlsx и .csv|Файлды окуу мүмкүн болбоду. .xlsx жана .csv ылайыктуу|Could not read the file. Use .xlsx or .csv
+how|Как это работает|Бул кантип иштейт|How it works
+login|Войти|Кирүү|Log in
+photoAlt|Предприниматель с коробкой у фургона, вдали заснеженные горы|Фургондун жанында коробка кармаган ишкер, алыста карлуу тоолор|A business owner holding a box by a van, snowy mountains behind
+h1|Оптовые закупки <br class="br">и продажи в Кыргызстане|Кыргызстандагы дүң <br class="br">сатып алуу жана сатуу|Wholesale buying <br class="br">and selling in Kyrgyzstan
+lead|Сравните предложения поставщиков, согласуйте закупку и следите за заказами своей компании.|Жеткирүүчүлөрдүн сунуштарын салыштырып, сатып алууну макулдашып, компанияңыздын буйрутмаларын көзөмөлдөңүз.|Compare supplier offers, approve a purchase and follow your company's orders.
+try|Попробовать без регистрации|Катталбастан көрүү|Try without signing up
+tryNote|Демо с примером компании|Үлгү компания менен демо|Demo with a sample company
+q1|Где сравнить цены?|Бааларды кайдан салыштырам?|Where can I compare prices?
+a1|На рынке. По каждому предложению видны цена за штуку и стоимость {n} вместе с доставкой.|Базарда. Ар бир сунушта бирдин баасы жана {n} жеткирүү менен кошо канча турары көрүнөт.|In the Market. Each offer shows the unit price and the cost of {n} with delivery.
+q2|Кто согласует закупку?|Сатып алууну ким макулдашат?|Who approves a purchase?
+a2|Владелец. До решения он видит поставщика, дату и итог, в примере это {s}.|Ээси. Чечимге чейин ал жеткирүүчүнү, күндү жана жалпы сумманы көрөт, үлгүдө бул {s}.|The owner. Before deciding they see the supplier, the date and the total, {s} in the example.
+q3|Что увидит владелец?|Ээси эмнени көрөт?|What does the owner see?
+a3|Продажи и закупки за месяц, новых клиентов и дела, которые требуют внимания.|Айлык сатууну жана сатып алууну, жаңы кардарларды жана көңүл бурууну талап кылган иштерди.|Monthly sales and purchases, new clients and the tasks that need attention.
+faq|Вопросы|Суроолор|Questions
+fq1|Это настоящие компании?|Булар чыныгы компанияларбы?|Are these real companies?
+fa1|Нет. Компании, люди, цены и заказы в демо вымышлены.|Жок. Демодогу компаниялар, адамдар, баалар жана буйрутмалар ойдон чыгарылган.|No. The companies, people, prices and orders in this demo are fictional.
+fq2|Почему один поставщик стоит выше другого?|Эмне үчүн бир жеткирүүчү экинчисинен жогору турат?|Why is one supplier listed above another?
+fa2|Сначала показаны ближайшие к месту поставки. Порядок можно сменить на срок или полную стоимость. Купить место в выдаче нельзя.|Адегенде жеткирүү жерине жакындары көрсөтүлөт. Тартипти мөөнөткө же толук баага алмаштырса болот. Орунду сатып алууга болбойт.|The nearest to the delivery place come first. You can sort by date or full cost. Positions cannot be bought.
+fq3|Сохранятся ли мои действия?|Аракеттерим сакталабы?|Are my actions saved?
+fa3|Да, в этом браузере. Начать заново можно через кнопку «Демо» в шапке.|Ооба, ушул браузерде. «Демо» баскычы аркылуу кайра баштаса болот.|Yes, in this browser. Use the “Demo” button in the header to start over.
+fq4|Уходят ли отсюда деньги или сообщения?|Бул жерден акча же билдирүү кетеби?|Does anything get paid or sent?
+fa4|Нет. Оплата, приглашения и сообщения моделируются внутри демо.|Жок. Төлөм, чакыруу жана билдирүүлөр демонун ичинде гана көрсөтүлөт.|No. Payments, invitations and messages are simulated inside the demo.
+foot|Platforma. Демонстрационная версия с вымышленными данными.|Platforma. Ойдон чыгарылган маалыматтуу демо версия.|Platforma. Demo version with fictional data.
+authH|Вход и регистрация|Кирүү жана каттоо|Log in or sign up
+authX|Введите телефон. Известного пользователя вернём в его компанию, новому поможем начать.|Телефонуңузду жазыңыз. Белгилүү колдонуучуну компаниясына кайтарабыз, жаңысына баштоого жардам беребиз.|Enter your phone. Returning users go to their company, new users get help starting.
+recoverH|Восстановление доступа|Кирүүнү калыбына келтирүү|Restore access
+recoverX|Если номер недоступен, подтвердите вход через почту, указанную в аккаунте.|Номер жеткиликсиз болсо, аккаунттагы почта аркылуу ырастаңыз.|If you lost your number, confirm with the email on your account.
+phone|Телефон|Телефон|Phone
+email|Почта|Почта|Email
+authHint|Для показа подставлен вымышленный контакт. Свой вводить не нужно.|Көрсөтүү үчүн ойдон чыгарылган байланыш коюлган. Өзүңүздүкүн жазбаңыз.|A fictional contact is filled in. You do not need to enter yours.
+knownUser|Известный пользователь|Белгилүү колдонуучу|Returning user
+newUserC|Новый пользователь|Жаңы колдонуучу|New user
+getCode|Получить код|Код алуу|Get a code
+byPhone|Войти по телефону|Телефон менен кирүү|Use phone
+byMail|Войти по почте|Почта менен кирүү|Use email
+mock|Макет входа, ничего не отправляется|Кирүүнүн макети, эч нерсе жөнөтүлбөйт|Mock-up, nothing is sent
+lostAccess|Нет доступа к номеру|Номерге мүмкүнчүлүк жок|I lost access to my number
+lookAround|Познакомиться с Platforma|Platforma менен таанышуу|Look around Platforma
+fixContact|Исправить контакт|Байланышты оңдоо|Change contact
+codeH|Введите код|Кодду жазыңыз|Enter the code
+codeX|Подтверждение для {c}|{c} үчүн ырастоо|Confirmation for {c}
+code|Код|Код|Code
+codeHint|В демо подходит 2412. Код 0000 показывает истёкший срок.|Демодо 2412 туура келет. 0000 коду мөөнөтү бүткөнүн көрсөтөт.|In the demo use 2412. The code 0000 shows an expired one.
+codeAgain|Запросить новый код|Жаңы код суроо|Request a new code
+codeSent|Новый тестовый код: 2412|Жаңы сыноо коду: 2412|New test code: 2412
+pathH|С чего начнём?|Эмнеден баштайбыз?|Where do we start?
+pathX|Выбор можно изменить позже.|Тандоону кийин өзгөртсө болот.|You can change this later.
+p_owner|У меня есть бизнес|Менин бизнесим бар|I have a business
+p_ownerX|Подключить ИП, компанию или одну точку|ЖИ, компания же бир түйүн кошуу|Connect a sole trader, company or one location
+p_staff|Я сотрудник компании|Мен компаниянын кызматкеримин|I work for a company
+p_staffX|Войти по приглашению владельца|Ээсинин чакыруусу менен кирүү|Join with an invitation from the owner
+p_future|Хочу открыть бизнес|Бизнес ачкым келет|I want to start a business
+p_futureX|Шаги оформления и черновик профиля|Каттоо кадамдары жана профилдин долбоору|Registration steps and a draft profile
+ob_s1|Найти|Табуу|Find
+ob_s2|Проверить|Текшерүү|Check
+ob_s3|Полномочия|Ыйгарым укук|Authority
+ob_h1|Найдите своё предприятие|Ишканаңызды табыңыз|Find your business
+ob_x1|Поиск идёт по учебному списку, это не государственный реестр.|Издөө окуу тизмеси боюнча жүрөт, бул мамлекеттик реестр эмес.|This searches a sample list, not a state registry.
+ob_find|Название или ИНН|Аталышы же ИСН|Name or tax ID
+ob_ph|Например, Тянь-Шань|Мисалы, Тянь-Шань|For example, Tyan-Shan
+inn|ИНН|ИСН|Tax ID
+ob_exists|Уже подключена, можно запросить доступ|Кошулган, уруксат сураса болот|Already connected, you can request access
+ob_free|Можно подключить|Кошсо болот|Can be connected
+ob_none|Ничего не нашлось. Проверьте написание или заполните карточку сами.|Эч нерсе табылган жок. Жазылышын текшериңиз же маалыматты өзүңүз толтуруңуз.|Nothing found. Check the spelling or fill in the details yourself.
+ob_manual|Моей компании нет в списке|Менин компаниям тизмеде жок|My company is not listed
+ob_h2|Сверьте реквизиты|Реквизиттерди салыштырыңыз|Check the details
+ob_x2|Эти сведения увидит оператор при проверке.|Бул маалыматты текшерүүдө оператор көрөт.|The operator will see this during the check.
+ob_type|Форма|Түрү|Type
+ty_llc|ОсОО|ЖЧК|LLC
+ty_ie|ИП|ЖИ|Sole trader
+ty_cafe|Кофейня|Кофекана|Coffee shop
+ty_shop|Магазин|Дүкөн|Shop
+ty_rest|Ресторан|Ресторан|Restaurant
+ty_other|Другое|Башка|Other
+ob_name|Название|Аталышы|Name
+ob_innH|14 цифр. Для демо подойдёт любой набор.|14 цифра. Демо үчүн каалагандай сан жарайт.|14 digits. Any number works in the demo.
+city|Город|Шаар|City
+ob_act|Чем занимаетесь|Эмне менен алектенесиз|What you do
+ob_h3|Подтвердите полномочия|Ыйгарым укукту ырастаңыз|Confirm your authority
+ob_x3|Предприятие и право представлять его проверяются отдельно.|Ишкана жана аны өкүлдөө укугу өзүнчө текшерилет.|The business and your right to represent it are checked separately.
+ob_power|Основание|Негиз|Basis
+pw_dir|Руководитель или сам ИП|Жетекчи же ЖИнин өзү|Director or the sole trader
+pw_poa|Доверенность|Ишеним кат|Power of attorney
+ob_scope|Что подключаем|Эмнени кошобуз|What to connect
+sc_all|Всю компанию|Бүтүндөй компанияны|The whole company
+sc_point|Одну точку|Бир түйүндү|One location
+ob_point|Название точки|Түйүндүн аталышы|Location name
+ob_manualCheck|Проверяет сотрудник Platforma. До решения можно готовить черновики и вести своих партнёров.|Platforma кызматкери текшерет. Чечимге чейин долбоор даярдап, өз өнөктөштөрүңүздү жүргүзө аласыз.|A Platforma employee checks this. Until then you can prepare drafts and manage your own partners.
+ob_send|Отправить на проверку|Текшерүүгө жөнөтүү|Send for checking
+ob_draft|Сохранить и закончить позже|Сактап, кийин бүтүрүү|Save and finish later
+waitH|Запрос на доступ отправлен|Уруксат суроо жөнөтүлдү|Access request sent
+waitX|Компания уже подключена, поэтому вторую карточку не создаём. Оператор проверит полномочия и откроет только заявленную точку.|Компания мурда кошулган, ошондуктан экинчи карточка түзүлбөйт. Оператор ыйгарым укукту текшерип, көрсөтүлгөн түйүндү гана ачат.|The company is already connected, so no copy is created. The operator will check your authority and open only the location you named.
+toStart|На стартовую страницу|Башкы баракка|To the start page
+verifyH|Проверка компании|Компанияны текшерүү|Company check
+vf_biz|Предприятие|Ишкана|Business
+vf_power|Полномочия представителя|Өкүлдүн ыйгарым укугу|Representative's authority
+vs_ok|Подтверждено|Ырасталды|Confirmed
+vs_review|На проверке|Текшерүүдө|Being checked
+vs_draft|Черновик|Долбоор|Draft
+vs_clarify|Нужны уточнения|Тактоо керек|More details needed
+vs_no|Отказ|Баш тартылды|Refused
+vs_limited|Доступ ограничен|Мүмкүнчүлүк чектелген|Access limited
+brand|Бренд|Бренд|Brand
+checked|Проверено|Текшерилген|Checked
+appeal|Обжаловать|Даттануу|Appeal
+fixSend|Исправить и отправить снова|Оңдоп, кайра жөнөтүү|Fix and send again
+prepOffer|Подготовить предложение|Сунуш даярдоо|Prepare an offer
+verifyNote|Проверка подтверждает регистрационные данные. Она не оценивает качество товаров и услуг.|Текшерүү каттоо маалыматын ырастайт. Ал товарлардын жана кызматтардын сапатын баалабайт.|The check confirms registration details. It does not rate goods or services.
+lock_h|Торговля откроется после проверки|Соода текшерүүдөн кийин ачылат|Trading opens after the check
+lock_x|Сейчас можно готовить черновики, вести своих партнёров, документы и расчёты.|Азыр долбоорлорду даярдап, өнөктөштөрдү, документтерди жана эсептешүүнү жүргүзө аласыз.|For now you can prepare drafts and manage your partners, documents and payments.
+lim_h|Торговля ограничена|Соода чектелген|Trading is limited
+lim_x|Причина: {w}|Себеби: {w}|Reason: {w}
+toVerify|Открыть проверку|Текшерүүнү ачуу|Open the check
+lockT|Действие доступно после проверки компании. Введённое сохранено|Аракет компания текшерилгенден кийин жеткиликтүү. Жазганыңыз сакталды|Available after the company check. Your input is saved
+joinH|Войти в команду|Командага кошулуу|Join a team
+joinX|Введите код приглашения от владельца.|Ээси берген чакыруу кодун жазыңыз.|Enter the invitation code from the owner.
+inviteCode|Код приглашения|Чакыруу коду|Invitation code
+noInvite|Нет приглашения?|Чакыруу жокпу?|No invitation?
+noInviteX|Попросите владельца открыть «Бизнес», затем «Команда» и «Пригласить». Он выберет вашу роль и точку.|Ээсинен «Бизнес», андан кийин «Команда» жана «Чакыруу» бөлүмүн ачуусун сураныңыз. Ал ролуңузду жана түйүндү тандайт.|Ask the owner to open Business, then Team and Invite. They will choose your role and location.
+joinH2|Приглашение в компанию|Компанияга чакыруу|Company invitation
+point|Точка|Түйүн|Location
+role|Роль|Ролу|Role
+validTill|Действует до|Жарактуу мөөнөтү|Valid until
+canDo|Что вы сможете делать|Эмне кыла аласыз|What you can do
+notOwner|Права владельца это приглашение не даёт.|Бул чакыруу ээсинин укуктарын бербейт.|This invitation does not give owner rights.
+accept|Принять приглашение|Чакырууну кабыл алуу|Accept invitation
+futH|Как начать своё дело|Өз ишиңизди кантип баштайсыз|How to start a business
+futX|Отмечайте пройденные шаги. Оформление проходит за пределами Platforma.|Өткөн кадамдарды белгилеңиз. Каттоо Platforma'дан тышкары жүрөт.|Tick the steps you have done. Registration happens outside Platforma.
+fut1|Определите форму|Түрүн аныктаңыз|Choose a legal form
+fut1x|ИП или юридическое лицо. Условия уточните в официальном источнике.|ЖИ же юридикалык жак. Шарттарын расмий булактан тактаңыз.|Sole trader or legal entity. Check the terms with an official source.
+fut2|Подготовьте сведения|Маалыматты даярдаңыз|Prepare the details
+fut2x|Название, вид деятельности, адрес.|Аталышы, иштин түрү, дареги.|Name, activity, address.
+fut3|Зарегистрируйтесь|Катталыңыз|Register
+fut3x|Через уполномоченный государственный орган.|Ыйгарым укуктуу мамлекеттик орган аркылуу.|With the authorised state body.
+fut4|Вернитесь в Platforma|Platforma'га кайтыңыз|Come back to Platforma
+fut4x|Привяжите действующий бизнес, черновик подставится сам.|Иштеп жаткан бизнесиңизди байлаңыз, долбоор өзү коюлат.|Link your registered business and the draft fills in.
+futLinks|В рабочей версии здесь будут проверенные ссылки на официальные сервисы. В макете адресов, сроков и пошлин нет намеренно.|Жумушчу версияда бул жерде расмий кызматтарга текшерилген шилтемелер болот. Макетте даректер, мөөнөттөр жана жыйымдар атайын көрсөтүлгөн жок.|The working version will link to verified official services. The mock-up deliberately shows no addresses, deadlines or fees.
+futDraft|Черновик профиля|Профилдин долбоору|Draft profile
+futBind|Бизнес уже оформлен|Бизнес катталган|My business is registered
+hiOwner|Доброе утро, {n}|Кутман таң, {n}|Good morning, {n}
+hi|Доброе утро|Кутман таң|Good morning
+noCards|Все показатели скрыты.|Бардык көрсөткүчтөр жашырылган.|All figures are hidden.
+customize|Настроить обзор|Көрүнүштү тууралоо|Customise overview
+customizeX|Порядок и набор видны только вам. Операции не меняются.|Тартип жана топтом сизге гана көрүнөт. Операциялар өзгөрбөйт.|Only you see this order. Your records do not change.
+emptyH|Здесь появятся ваши цифры|Бул жерде сандарыңыз пайда болот|Your figures will appear here
+emptyX|Добавьте первую сделку, партнёра или предложение.|Биринчи келишимди, өнөктөштү же сунушту кошуңуз.|Add your first deal, partner or offer.
+addDeal|Добавить закупку|Сатып алууну кошуу|Add a purchase
+addOffer|Добавить предложение|Сунуш кошуу|Add an offer
+addPartner|Добавить партнёра|Өнөктөш кошуу|Add a partner
+compare|Сравнить|Салыштыруу|Compare
+metricW|Показатель|Көрсөткүч|Figure
+change|Изменение|Өзгөрүү|Change
+noBase|нет базы|база жок|no base
+marketD|Товары и поставщики|Товарлар жана жеткирүүчүлөр|Goods and suppliers
+bizD|Заказы, склад и команда|Буйрутмалар, кампа жана команда|Orders, stock and team
+att|Требуют внимания|Көңүл буруңуз|Needs attention
+attNone|Срочных дел нет.|Шашылыш иштер жок.|Nothing urgent.
+order|Заказ|Буйрутма|Order
+deal|Закупка|Сатып алуу|Purchase
+waitDel|Ожидают поставки|Жеткирүү күтүлүүдө|Awaiting delivery
+at_approve|Согласовать закупку|Сатып алууну макулдашуу|Approve a purchase
+at_ship|Отгрузить заказ|Буйрутманы жөнөтүү|Ship the order
+at_result|Передать результат|Жыйынтыкты өткөрүү|Hand over the result
+at_recv|Принять поставку|Жеткирүүнү кабыл алуу|Receive the delivery
+at_acceptRes|Принять результат услуги|Кызматтын жыйынтыгын кабыл алуу|Accept the service result
+at_change|Решить по отмене остатка|Калдыкты жокко чыгаруу боюнча чечим|Decide on cancelling the rest
+at_partial|Решить по недопоставке|Жетпеген бөлүгүн чечүү|Resolve the shortfall
+at_restShip|Довезти остаток|Калдыгын жеткирүү|Deliver the rest
+at_terms|Проверить новые условия|Жаңы шарттарды карап чыгуу|Review new terms
+at_dispute|Открыт спор|Талаш ачылган|Dispute open
+hi_first|Начните с закупки на {s}: она ждёт вашего решения.|{s} сатып алуудан баштаңыз: ал сиздин чечимиңизди күтүүдө.|Start with the {s} purchase: it is waiting for you.
+c_sales|Продажи|Сатуу|Sales
+c_buys|Закупки|Сатып алуу|Purchases
+c_clients|Новые клиенты|Жаңы кардарлар|New clients
+c_mclients|Клиенты с рынка|Базардан келген кардарлар|Clients from the Market
+c_repeat|Повторные продажи|Кайталанган сатуулар|Repeat sales
+c_debtIn|Нам должны|Бизге карыз|Owed to us
+c_debtOut|Мы должны|Биз карызбыз|We owe
+c_stock|Стоимость запасов|Кампадагы товардын баасы|Stock value
+c_topGoods|Основные товары|Негизги товарлар|Top goods
+c_topPartners|Основные партнёры|Негизги өнөктөштөр|Top partners
+c_prices|Закупочные цены|Сатып алуу баалары|Purchase prices
+def_sales|Сумма принятого клиентами объёма на дату приёмки. Оплата считается отдельно.|Кардарлар кабыл алган көлөмдүн суммасы, кабыл алынган күн боюнча. Төлөм өзүнчө эсептелет.|Value of what clients accepted, by acceptance date. Payments are counted separately.
+def_buys|Сумма принятого нами объёма на дату приёмки. Согласованный заказ до приёмки сюда не входит.|Биз кабыл алган көлөмдүн суммасы, кабыл алынган күн боюнча. Макулдашылган буйрутма кабыл алынганга чейин кошулбайт.|Value of what we accepted, by acceptance date. An approved order is not counted until received.
+def_clients|Партнёры, чья первая исполненная продажа попала в период.|Биринчи аткарылган сатуусу ушул мезгилге туш келген өнөктөштөр.|Partners whose first completed sale falls in the period.
+def_mclients|Новые клиенты, первый заказ которых пришёл с рынка.|Биринчи буйрутмасы базардан келген жаңы кардарлар.|New clients whose first order came from the Market.
+def_repeat|Исполненные продажи тем, кто уже покупал раньше.|Мурда сатып алгандарга аткарылган сатуулар.|Completed sales to clients who bought before.
+def_debtIn|Принято клиентами минус отмеченная оплата.|Кардарлар кабыл алганы минус белгиленген төлөм.|Accepted by clients minus recorded payments.
+def_debtOut|Принято нами минус отмеченная оплата.|Биз кабыл алганы минус белгиленген төлөм.|Accepted by us minus recorded payments.
+def_stock|Остаток, умноженный на известную цену закупки с указанным основанием. Позиции без цены не входят.|Калдык белгилүү сатып алуу баасына көбөйтүлөт, негизи көрсөтүлөт. Баасы жок товар кирбейт.|Stock times a known purchase cost with its basis. Items without a cost are left out.
+def_topGoods|Продажи за период по товарам.|Мезгилдеги сатуу товарлар боюнча.|Sales in the period by product.
+def_topPartners|Продажи за период по клиентам.|Мезгилдеги сатуу кардарлар боюнча.|Sales in the period by client.
+def_prices|Цена за одинаковую единицу: первая и последняя закупка в доступных данных.|Бирдей өлчөм үчүн баа: жеткиликтүү маалыматтагы биринчи жана акыркы сатып алуу.|Price for the same unit: first and last purchase in the available data.
+dyn|Динамика|Динамика|Trend
+basis|Из чего сложилось|Эмнеден түзүлдү|What it is made of
+noOps|За этот период операций нет.|Бул мезгилде операция жок.|No records in this period.
+noDebt|Долгов нет.|Карыз жок.|No debts.
+costNone|Стоимость не указана|Баасы көрсөтүлгөн эмес|Cost not set
+onDate|На {d}|{d} карата|As of {d}
+howCount|Как считаем|Кантип эсептейбиз|How it is counted
+up|Выше|Жогору|Up
+down|Ниже|Төмөн|Down
+hide|Скрыть|Жашыруу|Hide
+hidden|Скрытые|Жашырылган|Hidden
+resetView|Вернуть исходный вид|Баштапкы көрүнүшкө кайтуу|Restore default view
+period|Период|Мезгил|Period
+per_day|Сегодня|Бүгүн|Today
+per_week|Семь дней|Жети күн|Seven days
+per_month|Этот месяц|Ушул ай|This month
+per_custom|Свой период|Өз мезгилиңиз|Custom period
+client|Клиент|Кардар|Client
+supplier|Поставщик|Жеткирүүчү|Supplier
+src_market|С рынка|Базардан|From the Market
+src_manual|Добавлен вручную|Кол менен кошулган|Added manually
+src_advice|По рекомендации|Сунуш менен|Referral
+tableL|Таблица|Таблица|Table

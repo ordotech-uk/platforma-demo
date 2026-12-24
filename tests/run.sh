@@ -1,4 +1,6 @@
 #!/bin/sh
-# Девять независимых частей, по три одновременно. Нужен Chrome или путь к нему в переменной CHROME.
-cd "$(dirname "$0")/.." && mkdir -p tests/shots
-printf '%s\n' 1440 1366 768 390 320 path1440 path390 keys fly | Q=1 xargs -P 3 -I{} node tests/test.mjs {}
+# Сценарии, движение и обход экранов, по три одновременно. Путь к Chrome задаёт переменная CHROME.
+cd "$(dirname "$0")" || exit 1
+printf '%s\n' 'scen.mjs s1' 'scen.mjs s2' 'scen.mjs s2b' 'scen.mjs s3' 'scen.mjs s3b' 'scen.mjs s4' 'scen.mjs s5' 'scen.mjs s6' 'scen.mjs s7' 'scen.mjs s8' 'scen.mjs s9' \
+ 'motion.mjs m1' 'motion.mjs m2' 'motion.mjs m3' 'motion.mjs m4' 'crawl.mjs aigul 1440 ru' 'crawl.mjs aigul 390 ky' 'crawl.mjs ermek 1440 en' |
+ xargs -P 3 -I{} sh -c 'r=$(node {} 2>&1); c=$?; echo "== {}: $r"; exit $c'
