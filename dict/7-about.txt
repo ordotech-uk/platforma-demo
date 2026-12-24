@@ -1,0 +1,67 @@
+ab_h|Весь бизнес в одном месте|Бизнесиңиз бир жерде|Your business in one place
+ab_x|Platforma объединяет оптовый рынок и ежедневную работу компании. Здесь находят поставщиков и покупателей, договариваются и ведут заказы, склад и документы.|Platforma дүң базарды жана компаниянын күнүмдүк ишин бириктирет. Бул жерде жеткирүүчүлөрдү жана кардарларды таап, макулдашып, буйрутмаларды, кампаны жана документтерди жүргүзүшөт.|Platforma brings a wholesale market and a company's daily work together. Find suppliers and buyers, agree terms, and run orders, stock and documents.
+ab_ex|Пример: один заказ на кофе, от запроса до отчёта|Мисал: бир кофе буйрутмасы, суроодон отчётко чейин|Example: one coffee order, from enquiry to report
+ab_stage|Разделы Platforma|Platforma бөлүмдөрү|Platforma sections
+ab_1h|Кому подходит|Кимге ылайыктуу|Who it is for
+ab_1|Компаниям Кыргызстана, которые покупают или продают оптом: кофейням, магазинам, поставщикам, перевозчикам.|Дүңүнөн сатып алган же саткан Кыргызстандын компанияларына: кофеканаларга, дүкөндөргө, жеткирүүчүлөргө, ташуучуларга.|Companies in Kyrgyzstan that buy or sell wholesale: cafés, shops, suppliers and carriers.
+ab_2h|Что внутри|Ичинде эмне бар|What is inside
+ab_2|Рынок, заказы, чаты, база клиентов, склад, документы, расчёты и права сотрудников. Условия сделки вводят один раз.|Базар, буйрутмалар, чаттар, кардарлар базасы, кампа, документтер, эсептешүүлөр жана кызматкерлердин укуктары. Бүтүмдүн шарттары бир жолу киргизилет.|Market, orders, chats, customer records, stock, documents, payments and staff permissions. Deal terms are entered once.
+ab_3h|Что в планах|Пландар|What is planned
+ab_3|Полная ERP и ИИ-помощник. В версию 1.0 они не входят, поэтому на экране показаны как идея.|Толук ERP жана ЖИ жардамчысы. Алар 1.0 версиясына кирбейт, ошондуктан экранда идея катары көрсөтүлгөн.|Full ERP and an AI assistant. They are not part of version 1.0, so the screen shows them as an idea.
+ab_open|Открыть демо компании|Компаниянын демосун ачуу|Open the company demo
+sc_n1|Связи|Байланыштар|Network
+sc_n5|Аналитика|Талдоо|Analytics
+sc_n6|ИИ|ЖИ|AI
+sc_demo|Демо|Демо|Demo
+sc_city|Бишкек|Бишкек|Bishkek
+sc_coffee|Кофе в зёрнах|Дан кофе|Coffee beans
+sc_t0|Кофейня находит ваш кофе|Кофекана товарыңызды табат|A café finds your product
+sc_d0|Измените объём партии. Сумма заказа обновится во всех разделах.|Товардын көлөмүн өзгөртүңүз. Буйрутманын суммасы бардык бөлүмдөрдө өзгөрөт.|Change the quantity to update the order across every section.
+sc_t1|Новый покупатель уже в базе|Жаңы кардар базада|Your new buyer is on file
+sc_d1|Запрос связан с компанией. Контакты и история сохранятся для следующей продажи.|Суроо компанияга байланыштырылат. Байланыштар менен тарых кийинки сатууга сакталат.|The enquiry links to the company, keeping its details and history for next time.
+sc_t2|Договариваетесь в чате|Чатта макулдашасыз|Agree the details in chat
+sc_d2|Количество, цена и срок из переписки переходят в заказ. Стороны подтверждают условия отдельно.|Сүйлөшүүдөгү көлөм, баа жана мөөнөт буйрутмага өтөт. Тараптар шарттарды өзүнчө ырасташат.|The quantity, price and date carry over to the order. Both sides confirm the terms separately.
+sc_t3|Условия переходят в CRM|Шарттар CRM системасына өтөт|The deal moves into CRM
+sc_d3|Менеджер видит клиента, сумму и следующий шаг. Вводить данные второй раз не нужно.|Менеджер кардарды, сумманы жана кийинки кадамды көрөт. Кайра киргизүүнүн кереги жок.|The manager sees the customer, value and next step. No retyping.
+sc_t4|Склад и документы|Кампа жана документтер|Stock and documents
+sc_d4|В версии 1.0 кладовщик подтверждает отгрузку, накладная заполняется из заказа. Полная ERP в планах.|1.0 версиясында кампачы жөнөтүүнү ырастайт, коштомо кагаз буйрутмадан толтурулат. Толук ERP пландалууда.|In 1.0, staff confirm dispatch and the order fills the delivery note. Full ERP is planned for later.
+sc_t5|Покупатель принял поставку|Кардар товарды кабыл алды|The buyer accepted delivery
+sc_d5|Продажи выросли на {s}. Оплата учитывается отдельно.|Сатуу өстү: {s}. Төлөм өзүнчө эсептелет.|Sales increased by {s}. Payments are tracked separately.
+sc_t6|ИИ-помощник, в планах|ЖИ жардамчысы, планда|AI assistant, planned
+sc_d6|Пример будущей подсказки на данных сделки. Ответ подготовлен заранее.|Бүтүм боюнча келечектеги кеңештин мисалы. Жооп алдын ала даярдалган.|A preview of a future suggestion based on this order. The answer is prewritten.
+sc_roast|Средняя обжарка, {s} за кг|Орточо куурулган, 1 кг {s}|Medium roast, {s} per kg
+sc_incl|Доставка включена|Жеткирүү баага кирет|Delivery included
+sc_less|Уменьшить объём|Көлөмдү азайтуу|Decrease quantity
+sc_more|Увеличить объём|Көлөмдү көбөйтүү|Increase quantity
+sc_newc|Новый контакт|Жаңы байланыш|New contact
+sc_from|Запрос из раздела «Рынок»|«Базар» бөлүмүнөн суроо|Enquiry from Market
+sc_good|Товар|Товар|Product
+sc_vol|Объём|Көлөм|Quantity
+sc_sum|Сумма запроса|Суроонун суммасы|Enquiry value
+sc_m1|Привезёте {q} завтра к 10 утра?|Эртең саат 10го чейин {q} жеткиресизби?|Can you deliver {q} by 10 tomorrow?
+sc_m2|Да, с доставкой {s}.|Ооба, жеткирүү менен {s}.|Yes, {s} including delivery.
+sc_m3|Отлично, берём!|Жакшы, алабыз!|Great, we'll take it!
+sc_sale|Продажа № 1048|Сатуу № 1048|Sale No. 1048
+sc_stg|Этап|Этап|Stage
+sc_ok|Заказ подтверждён|Буйрутма ырасталды|Order confirmed
+sc_who|Ответственный|Жооптуу|Owner
+sc_ivan|Иван Иванов|Иван Иванов|Ivan Ivanov
+sc_task|Задача|Тапшырма|Task
+sc_ship|Отгрузить {q}|{q} жөнөтүү|Dispatch {q}
+sc_note|Накладная № 1048|Коштомо кагаз № 1048|Delivery note No. 1048
+sc_was|На складе было|Кампада болгон|Stock before
+sc_left|Осталось|Калды|Stock left
+sc_done|Отгрузка подтверждена|Жөнөтүү ырасталды|Dispatch confirmed
+sc_dec|Продажи, декабрь|Сатуу, декабрь|Sales, December
+sc_bef|До заказа|Буйрутмага чейин|Before this order
+sc_due|К оплате по заказу|Төлөнө турган сумма|Amount due
+sc_fut|Концепция. После версии 1.0|Концепция. 1.0 версиясынан кийин|Concept. Beyond version 1.0
+sc_ask|Что осталось сделать?|Дагы эмне кылуу керек?|What still needs doing?
+sc_ans|{c} приняла {q} кофе. Оплата {s} пока не отмечена. Проверьте поступление, прежде чем напоминать.|{c} {q} кофе кабыл алды. {s} төлөм азырынча белгилене элек. Эскертүүдөн мурун төлөмдү текшериңиз.|{c} accepted {q} of coffee. The {s} payment has not been recorded yet. Check your receipts before sending a reminder.
+sc_src|Источник: заказ № 1048 и расчёты|Булак: № 1048 буйрутма жана эсептешүүлөр|Source: order No. 1048 and payments
+sc_prev|Предыдущий шаг|Мурунку кадам|Previous step
+sc_nxt|Следующий шаг|Кийинки кадам|Next step
+sc_play|Смотреть, 30 с|Көрүү, 30 с|Play, 30 s
+sc_go|Продолжить|Улантуу|Continue
+sc_pause|Пауза|Токтотуу|Pause
+sc_again|Ещё раз|Кайталоо|Replay

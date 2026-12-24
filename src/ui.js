@@ -69,7 +69,7 @@ function shell(body,c=''){
  const nav=k=>NAV.map(([n,ic])=>`<button data-a="go:${n}" ${cur===n?'aria-current="page"':''}>${k?I(ic):''}<span>${t(n)}</span>${n==='chats'&&un?`<em>${un}</em>`:''}</button>`).join('');
  return`<div class="scr ${c}">${c==='morning'?`<svg class="sky" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">${WIDE}</svg>`:''}
  ${foreign?`<div class="asbar"><span>${t('asNow',{n:tx(usr(S.actor).name),c:isOper()?t('operator'):cn(S.company)})}</span><button data-a="as:ivan">${t('asBack')}</button></div>`:''}
- <header class="wrap bar"><button class="who" data-a="menu" id="whoBtn" aria-haspopup="dialog"><strong>${comp?tx(comp.name):t('operator')}</strong></button><button class="tag" id="demoBtn" data-a="demo" aria-haspopup="dialog">${t('demo')}</button>
+ <header class="wrap bar"><button class="who" data-a="menu" id="whoBtn" aria-haspopup="dialog"><strong>${comp?tx(comp.name):t('operator')}</strong></button>
  ${comp?`<nav class="top-nav" aria-label="${t('sections')}">${nav(0)}</nav>`:''}
  <span class="tools">${comp?`<button data-a="go:notes" aria-label="${t('notes')}${nn?': '+nn:''}">${I('bell')}${nn?`<em>${nn}</em>`:''}</button>`:''}<button id="menuBtn" data-a="menu" aria-haspopup="dialog" aria-label="${t('menu')}">${I('menu')}</button></span></header>
  <main class="wrap app">${body}</main>${comp?`<nav class="dock" aria-label="${t('sections')}">${nav(1)}</nav>`:''}</div>`;

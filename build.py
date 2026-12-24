@@ -3,7 +3,7 @@ import base64,re,json,subprocess,sys
 from fontTools.ttLib import TTFont
 b=lambda p:base64.b64encode(open(p,'rb').read()).decode()
 r=lambda p:open(p,encoding='utf8').read()
-ORDER=['core','data','rules','moves','files','art','ui','v-start','v-home','v-market','v-deal','v-biz','v-ops','boot']
+ORDER=['core','data','rules','moves','files','art','ui','v-start','v-about','v-home','v-market','v-deal','v-biz','v-ops','boot']
 # Словари: в исходнике строка на ключ, в сборке три отдельных словаря
 D={'ru':{},'ky':{},'en':{}}
 import glob
@@ -40,7 +40,7 @@ html=f'''<!DOCTYPE html>
 <style>
 {r('src/style.css')}
 /* Фотография одна на все экраны: чтобы заменить её, поменяйте только --photo. */
-:root{{--photo:url(data:image/webp;base64,{b('assets/photo.webp')})}}
+:root{{--photo:url(data:image/webp;base64,{b('assets/photo.webp')});--coffee:url(data:image/webp;base64,{b('assets/coffee.webp')})}}
 {fonts}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>{grad}{hills}</defs></svg>

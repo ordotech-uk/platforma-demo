@@ -1,4 +1,4 @@
-/* Уведомления, аккаунт, поддержка, идеи, оператор, меню показа: R1–R3 */
+/* Уведомления, аккаунт, поддержка, идеи, оператор, меню: R1–R3 */
 const nv=v=>Object.fromEntries(Object.entries(v||{}).map(([k,x])=>[k,k==='co'?cn(x):tx(x)]));
 V.notes=()=>{const l=myNotes();return shell(`${back()}${head(t('notes'),'',unreadNotes()?b2('noteAll',t('readAll')):'')}${l.length?list(l.map(n=>row('note:'+n.id,'bell',t(n.k,nv(n.v)),dt(n.d),n.read.includes(S.actor)?'':`<em aria-label="${t('unread')}"></em>`))):empty(t('noNotif'),t('noNotifX'))}`)};
 Object.assign(A,{noteAll(){for(const n of myNotes())if(!n.read.includes(S.actor))n.read.push(S.actor);save();draw()},
@@ -79,25 +79,17 @@ Object.assign(SH,{
  appeal:()=>apForm('lim',S.company),appealRv:i=>apForm('rv',i),appealTk:i=>apForm('tk',i),
  invite2:i=>{const r=rq(i),l=DB.companies.filter(c=>c.id!==S.company&&tradeOk(c)&&!r.to.includes(c.id)&&!r.replies.some(z=>z.co===c.id)&&!related(c.id,S.company));return[t('inviteSup'),`<p class="soft">${t('inviteSupX')}</p>${l.map(c=>`<button class="opt" data-a="inv2:${i}:${c.id}"><span><b>${nm(c)}</b><small>${tx(c.act)}</small></span>${I('plus')}</button>`).join('')}`]},
  langs:()=>[t('lang'),langList(),'corner'],
- menu:()=>{const g=(a,l,c)=>`<button class="opt" data-a="${a}">${l}${c||''}</button>`;return[t('menu'),`${my()?`<div class="mco">${logo(my())}<div><b>${nm(my())}</b><small class="soft">${tx(usr(S.actor).name)}</small></div></div>${myComps().filter(c=>c!==S.company).map(c=>g('comp:'+c,cn(c),I('next'))).join('')}`:''}${g('go:account',t('account'))}${g('go:support',t('support'))}${g('go:feedback',t('improve'))}${g('go:news',t('news'))}${g('go:intro',t('about'))}<h3>${t('lang')}</h3>${langList()}${b2('exit',t('exit'))}`,'corner']},
- demo:()=>{const o=ord('o204'),g=stage(o),u=k=>`<button class="opt" data-a="as:${k}" ${S.actor===k?'aria-current="true"':''}><span><b>${tx(usr(k).name)}</b><small>${k==='oper'?t('operator'):k==='new'?t('dm_new'):tx(roleOf(DB.members.find(x=>x.user===k),co(DEMO_USERS[k])).name)+'. '+cn(DEMO_USERS[k])+(k==='ermek'?'. '+ptName('ala2'):'')}</small></span>${S.actor===k?I('tick'):''}</button>`;
-  return[t('dm_h'),`<p class="soft">${t('dm_x')}</p><h3>${t('dm_date')}: ${dt(S.today,true)}</h3><div class="acts col">${g==='approve'?`<p class="soft">${t('dm_first')}</p>`:''}${g==='await'?btn('toDeliv',t('dm_deliv')):''}${b2('nextDay',t('dm_next',{d:dt(addDays(S.today,1))}))}</div>
-  <h3>${t('dm_who')}</h3>${['ivan','aibek','daniyar','gulnara','aigul','ermek'].map(u).join('')}<details class="def"><summary>${t('dm_others')}${I('down')}</summary>${['u_bpak','u_bakyt','u_jol','u_chuy','u_nur','new'].map(u).join('')}</details>${u('oper')}
-  <h3>${t('dm_net')}</h3><div class="chips">${['ok','slow','off','fail'].map(k=>`<button data-a="net:${k}" aria-pressed="${S.net===k}">${t('net_'+k)}</button>`).join('')}</div>
-  <h3>${t('dm_more')}</h3><button class="opt" data-a="comp0">${t('dm_empty')}${I('next')}</button><button class="opt" data-a="sheet:route">${t('dm_route')}${I('next')}</button><button class="opt" data-a="sheet:cover">${t('dm_cover')}${I('next')}</button>${b2('sheet:reset',t('reset'))}`]},
- route:()=>[t('dm_route'),`<ol class="route">${[1,2,3,4,5,6].map(n=>`<li><b>${t('rt'+n)}</b><p class="soft">${t('rt'+n+'x')}</p></li>`).join('')}</ol>${btn('routeGo',t('rtGo'))}`],
- cover:()=>[t('dm_cover'),`<p class="soft">${t('cov_x')}</p><div class="cov">${COVER.map(([c,s])=>`<div><b>${c}</b><span>${t('cov_'+c)}</span>${st(t('cs_'+s),s==='ok'?'ok':'')}</div>`).join('')}</div>`],
+ menu:()=>{const g=(a,l,c)=>`<button class="opt" data-a="${a}">${l}${c||''}</button>`;return[t('menu'),`${my()?`<div class="mco">${logo(my())}<div><b>${nm(my())}</b><small class="soft">${tx(usr(S.actor).name)}</small></div></div>${myComps().filter(c=>c!==S.company).map(c=>g('comp:'+c,cn(c),I('next'))).join('')}`:''}${g('go:account',t('account'))}${g('go:support',t('support'))}${g('go:feedback',t('improve'))}${g('go:news',t('news'))}${g('go:about',t('about'))}<h3>${t('lang')}</h3>${langList()}<div class="acts">${b2('sheet:reset',t('reset'))}${b2('exit',t('exit'))}</div>`,'corner']},
  reset:()=>[t('reset'),`<p>${t('resetX')}</p><div class="acts">${btn('reset',t('reset'))}${b2('close',t('cancel'))}</div>`]
 });
-const COVER=['O1','O2','O3','O4','O5','M1','M2','M3','M4','M5','B1','B2','B3','B4','B5','B6','R1'].map(k=>[k,'ok']).concat([['R2','part'],['R3','env']]);
 const langList=()=>Object.keys(LANGS).map(l=>`<button class="opt" lang="${l}" data-a="lang:${l}" ${S.lang===l?'aria-current="true"':''}>${LANGS[l]}${S.lang===l?I('tick'):''}</button>`).join('');
 const KEEP=['order','request','chat','chats','company','offer','market','home','news','feedback','compare'];
-/* Выполнить шаг от имени другой стороны: только для меню показа */
+/* Выполнить шаг от имени другой стороны: шаг для проверок */
 const actAs=(u,fn)=>{const a=S.actor,c=S.company;S.actor=u;S.company=DEMO_USERS[u];try{fn()}finally{S.actor=a;S.company=c}};
 function onDay(){for(const x of DB.tasks)if(!x.done&&x.rem===S.today)notifyU(x.u,x.company,'nt_remind',{t:x.x},['tasks',null]);for(const o of DB.orders)if(!o.hist&&agreed(o)&&!o.done&&o.due===S.today&&o.seller&&!o.ev.length)notify(o.seller,'sell.view',o.sp,'nt_due',{no:o.no},['order',o.id])}
 Object.assign(A,{
  as(u){const n=S.r.n;S.actor=u;S.company=u==='new'?DB.members.find(x=>x.user==='new'&&x.st==='ok')?.company||null:DEMO_USERS[u];S.show.brand=null;if(u==='oper')return go('oper');if(u==='new'&&!S.company){S.auth={step:'path'};return go('auth')}KEEP.includes(n)?go(n,S.r.id,{same:1}):go('home')},
- net(k){S.net=k;save();draw()},comp0(){S.actor='ivan';S.company='alas';go('home')},routeGo(){S.sheet=null;A.reset(1)},
+ net(k){S.net=k;save();draw()},comp0(){S.actor='ivan';S.company='alas';go('home')},
  nextDay(){S.today=addDays(S.today,1);onDay();save();draw()},
  toDeliv(){const o=ord('o204');if(stage(o)!=='await')return;if(S.today<'2026-12-25'){S.today='2026-12-25';onDay()}actAs('u_bpak',()=>M.ship(o,{l1:o.lines[0].qty},'bw1'));S.actor='daniyar';S.company='ala';toast('dm_delivT');save();go('order','o204')},
  reset(keep){const l=S.lang;wipe();DB=seed();S=freshState();setup();if(keep===1){S.lang=l;go('home')}else go('welcome')}

@@ -123,60 +123,6 @@ opStudyA|Спасибо, изучаем.|Рахмат, карап жатабыз
 opPlanA|Добавили в следующий пакет.|Кийинки топтомго коштук.|Added to the next release.
 opFixA|Исправлено без ожидания пакета.|Топтомду күтпөй оңдолду.|Fixed without waiting for the release.
 opOut|Вошло в обновление.|Жаңыртууга кирди.|Included in the update.
-dm_h|Меню показа|Көрсөтүү менюсу|Presenter menu
-dm_x|Инструмент демонстрации. В рабочей версии переключателя ролей и дат нет.|Көрсөтүү куралы. Жумушчу версияда ролдорду жана күндөрдү алмаштыргыч жок.|A demo tool. The real product has no role or date switch.
-dm_date|Дата примера|Үлгүнүн күнү|Sample date
-dm_first|Чтобы перейти к поставке, сначала согласуйте закупку стаканов.|Жеткирүүгө өтүү үчүн адегенде стакандарды сатып алууну макулдашыңыз.|To jump to the delivery, approve the cups purchase first.
-dm_deliv|Перейти к поставке, 25 декабря|Жеткирүүгө өтүү, 25-декабрь|Go to the delivery, 25 December
 dm_delivT|25 декабря: поставщик отгрузил 6 000 штук по накладной. Вы смотрите как кладовщик|25-декабрь: жеткирүүчү жүк кагазы менен 6 000 даана жөнөттү. Сиз кампачы катары көрүп жатасыз|25 December: the supplier shipped 6,000 with a waybill. You are viewing as the warehouse keeper
-dm_next|Следующий день, {d}|Кийинки күн, {d}|Next day, {d}
-dm_who|Чьими глазами смотреть|Кимдин көзү менен көрүү|Whose view to show
-dm_others|Другая сторона сделки|Бүтүмдүн экинчи тарабы|The other side of the deal
-dm_new|Без компании|Компаниясы жок|No company
-dm_net|Связь|Байланыш|Connection
-net_ok|Обычная|Кадимки|Normal
-net_slow|Медленная|Жай|Slow
-net_off|Нет сети|Байланыш жок|Offline
-net_fail|Один сбой|Бир ката|One failure
-dm_more|Ещё|Дагы|More
-dm_empty|Открыть пустую компанию|Бош компанияны ачуу|Open an empty company
-dm_route|Маршрут на 90 секунд|90 секунддук маршрут|90-second route
-dm_cover|Что покрыто по разделам 1.0|1.0 бөлүмдөрү боюнча эмне камтылган|Coverage of the 1.0 scope
 reset|Начать заново|Кайра баштоо|Start over
 resetX|Сотрутся только вымышленные данные этого демо в этом браузере.|Ушул браузердеги демонун ойдон чыгарылган маалыматы гана өчүрүлөт.|Only this demo's fictional data in this browser will be erased.
-rt1|Утро и цифры|Эртең мененки сандар|Morning figures
-rt1x|«Владелец видит продажи, закупки и новых клиентов». Главная.|«Ээси сатууну, сатып алууну жана жаңы кардарларды көрөт». Башкы бет.|“The owner sees sales, purchases and new clients.” Home.
-rt2|Сравнение|Салыштыруу|Comparison
-rt2x|«Дешевле за штуку не значит дешевле с доставкой». Рынок, сравнение стаканов.|«Бирдин баасы арзан болсо, жеткирүү менен да арзан дегенди билдирбейт». Базар, стакандарды салыштыруу.|“A lower unit price is not a lower total.” Market, cups comparison.
-rt3|Решение|Чечим|Decision
-rt3x|«Одно нажатие, без платежа». Согласовать на 32 400 сом.|«Бир басуу, төлөмсүз». 32 400 сомго макулдашуу.|“One tap, no payment.” Approve for 32,400 KGS.
-rt4|Поставка|Жеткирүү|Delivery
-rt4x|«Привезли 4 800 из 6 000, на склад попало только принятое». Меню показа, «Перейти к поставке».|«6 000ден 4 800 келди, кампага кабыл алынганы гана кирди». Көрсөтүү менюсу, «Жеткирүүгө өтүү».|“4,800 of 6,000 arrived, only that enters stock.” Presenter menu, Go to the delivery.
-rt5|Расчёты|Эсептешүү|Payments
-rt5x|«Долг считается по факту, от суммы до документа два нажатия». Бизнес, Расчёты.|«Карыз факт боюнча эсептелет, суммадан документке эки басуу». Бизнес, Эсептешүү.|“Debt follows what was received, two taps to the document.” Business, Payments.
-rt6|Команда|Команда|Team
-rt6x|«У каждого свой доступ, вторая точка этой закупки не видит». Сменить роль на закупщика Аламедина.|«Ар кимдин өз уруксаты бар, экинчи түйүн бул сатып алууну көрбөйт». Аламүдүндүн сатып алуучусуна өтүү.|“Everyone has their own access; the second location cannot see this purchase.” Switch to the Alamedin buyer.
-rtGo|Начать показ с чистых данных|Көрсөтүүнү таза маалымат менен баштоо|Start with fresh data
-cov_x|Отметки относятся к макету, а не к готовности продукта к запуску.|Белгилер макетке тиешелүү, продуктунун даярдыгына эмес.|Marks describe the prototype, not launch readiness.
-cs_ok|Проверено в макете|Макетте текшерилди|Checked in the prototype
-cs_part|Частично|Жарым-жартылай|Partly
-cs_env|Нужна рабочая среда|Жумушчу чөйрө керек|Needs a live environment
-cov_O1|Вход, регистрация, три пути|Кирүү, каттоо, үч жол|Login, sign-up, three paths
-cov_O2|Проверка, отказ, ограничение|Текшерүү, баш тартуу, чектөө|Checks, refusal, limits
-cov_O3|Компания, бренды, роли|Компания, бренддер, ролдор|Company, brands, roles
-cov_O4|Функции по задаче и правам|Милдет жана укукка жараша функциялар|Features by task and rights
-cov_O5|Равные условия, без комиссии|Бирдей шарттар, комиссиясыз|Equal terms, no commission
-cov_M1|Каталог, поиск, сравнение|Каталог, издөө, салыштыруу|Catalogue, search, comparison
-cov_M2|Три вида заявок|Суроо-талаптын үч түрү|Three kinds of request
-cov_M3|Чаты и версии условий|Чаттар жана шарттардын версиялары|Chats and versions of terms
-cov_M4|Поставка, приёмка, спор, услуга|Жеткирүү, кабыл алуу, талаш, кызмат|Delivery, receipt, dispute, service
-cov_M5|История, отзывы, обжалование|Тарых, пикирлер, даттануу|History, reviews, appeals
-cov_B1|Партнёры, воронка, задачи|Өнөктөштөр, воронка, тапшырмалар|Partners, pipeline, tasks
-cov_B2|Закрытые партнёры и связь|Жабык өнөктөштөр жана байланыш|Private partners and linking
-cov_B3|Склад и движения|Кампа жана кыймылдар|Stock and movements
-cov_B4|Документы, PDF и Excel|Документтер, PDF жана Excel|Documents, PDF and Excel
-cov_B5|Долги, оплаты, календарь|Карыздар, төлөмдөр, календарь|Debts, payments, calendar
-cov_B6|Обзор и расшифровка сумм|Көрүнүш жана суммалардын чечмелениши|Overview and breakdowns
-cov_R1|Идеи, ответы, «Что нового»|Идеялар, жооптор, «Эмне жаңылык»|Ideas, replies, What's new
-cov_R2|Ритм выпусков, показан на примере|Чыгарылыш ритми, мисалда көрсөтүлдү|Release rhythm, shown by example
-cov_R3|Сайт, магазины приложений, мониторинг|Сайт, колдонмо дүкөндөрү, мониторинг|Website, app stores, monitoring

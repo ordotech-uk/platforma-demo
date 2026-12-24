@@ -2,7 +2,7 @@
 const app=$('#app'),dlg=$('#dlg');
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 function setup(){S.cmp=['of1','of2'];S.cmpNeed={qty:6000,due:'2026-12-26'}}
-const PUB=['welcome','intro','auth','onb','waiting','join','future'];
+const PUB=['welcome','intro','auth','onb','waiting','join','future','about'];
 const page=()=>{
  if(!V[S.r.n])S.r={n:'home'};
  if(S.company&&!PUB.includes(S.r.n)&&!me())return plain(`${empty(t('offH'),t('offX'),S.actor==='ivan'?'':b2('as:ivan',t('asBack')))}`);
@@ -65,7 +65,7 @@ addEventListener('popstate',e=>{const s=e.state;if(!s?.r)return;const b=(s.i||0)
 Object.assign(A,{
  go,back(){if(['auth','onb'].includes(S.r.n)){if(S.r.n==='auth'&&S.auth.step==='code'){S.auth.step=null;return show()}if(S.r.n==='onb'&&S.f.onb?.step>1&&!S.f.onb.made){S.f.onb.step--;return show()}}if(!trail.length&&!hi)return go('home');const n=hi,k=trail.length;if(histOk)history.back();setTimeout(()=>{if(hi===n&&trail.length===k&&k){const s=trail.pop();hi=Math.max(0,hi-1);S.sheet=null;S.r=s.r;save();show('h1',{y:s.y,dir:'out'})}},histOk?250:0)},
  sheet(n,...a){if(!S.sheet)opener=mark();S.sheet={n,a:a.join(':')};draw();if(dlg.open)$('#dlgH')?.focus({preventScroll:true})},close(){S.sheet=null;draw()},
- demo(){A.sheet('demo')},menu(){A.sheet('menu')},langs(){A.sheet('langs')},
+ menu(){A.sheet('menu')},langs(){A.sheet('langs')},
  lang(l){S.lang=l;S.sheet=null;save();draw()},hint(k){S.hints[k]=1;save();draw('h1')},untoast(){S.toast=null;draw()},retry(){const f=retryFn;retryFn=null;if(S.net==='off')S.net='ok';S.toast=null;f?f():draw()},
  tab(n,k){if(S.tab[n]===k)return;S.tab[n]=k;S.show.more=0;save();const f=()=>draw(`#tb-${n}-${k}`);if(calm.matches||!document.startViewTransition||!$(`#tb-${n}-${k}`))return f();document.documentElement.dataset.dir='tab';vt?.skipTransition?.();const v=vt=document.startViewTransition(f);v.ready.catch(()=>{});v.finished.catch(()=>{}).finally(()=>{if(vt===v){vt=null;delete document.documentElement.dataset.dir}})}
 });
@@ -93,6 +93,7 @@ const onField=(e,done)=>{const el=e.target;
 document.addEventListener('input',e=>onField(e,false));document.addEventListener('change',e=>onField(e,true));
 document.addEventListener('keydown',e=>{
  if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&e.target.matches?.('.compose textarea')){e.preventDefault();return fire(e.target.form.dataset.submit)}
+ if(S.r.n==='about'&&!dlg.open&&/^Arrow(Left|Right)$/.test(e.key)){e.preventDefault();return A.sc(SC.at+(e.key==='ArrowRight'?1:-1))}
  const x=e.target.closest?.('[role=tab]');if(!x)return;const all=$$('[role=tab]',x.parentElement),i=all.indexOf(x),n=all.length,j={ArrowRight:(i+1)%n,ArrowDown:(i+1)%n,ArrowLeft:(i+n-1)%n,ArrowUp:(i+n-1)%n,Home:0,End:n-1}[e.key];if(j!==undefined){e.preventDefault();all[j].click()}});
 async function takeFile(el){
  const[f,k]=el.dataset.file.split(':'),x=el.files[0],o={name:x.name,size:x.size,key:'f'+Date.now()};if(x.size>20e6){toast('fileBig',null,{bad:1});return draw()}MEM.set(o.key,x);

@@ -27,7 +27,7 @@ async s1(){ // сравнение и согласование
  const fl=await E(()=>__p.DB.offers.filter(o=>/flour/.test(o.title)&&o.st==='pub').map(o=>o.id));ok(fl.length>=2,'мука '+fl);await E(()=>{__p.S.cmp=[];});for(const i of fl.slice(0,3))await A(p,'cmpAdd',i);await go('compare');await f('cmp-qty',76);await has('4 200 сом');await has('4 300 сом');await has(/уточн/i,'неизвестная доставка');
 },
 async s2(){ // поставка, частичная приёмка, отмена остатка, оплата
- await go('order','o204');await c('ordOk:o204');await c('demo');await c('toDeliv');await has('25 декабря');const o=await O('o204');ok(o.ev.length===1,'отгружено');ok(await hand('@cups250')===0,'до приёмки склада нет');
+ await go('order','o204');await c('ordOk:o204');await A(p,'toDeliv');await has('25 декабря');const o=await O('o204');ok(o.ev.length===1,'отгружено');ok(await hand('@cups250')===0,'до приёмки склада нет');
  await f('recvo204-q_l1',7000);await c('recv:o204');await has(/больше/i);await f('recvo204-q_l1',4800);await p.waitForSelector('#f-recvo204-why');await c('recv:o204');ok(await hand('@cups250')===4800,'склад 4800: '+await hand('@cups250'));
  await go('stock');await has(/К получению\s*1 200/,'ожидается 1200');const bills=await E(()=>__p.DB.docs.filter(d=>d.order==='o204'&&d.type==='waybill').length);ok(bills===1,'накладная '+bills);
  await as('ivan');await go('order','o204');await has('1 200');await c('chAsk:o204');await as('u_bpak');await go('order','o204');await c('chOk:o204');await as('ivan');await go('order','o204');await has('25 920 сом');await has('6 480');await has(/Исполнено/);
@@ -143,6 +143,25 @@ async s9(){ // условия, бренды, отсрочка, ограниче�
  await go('offer','of2');await p.locator('[data-a^="sheet:complain"]').click();await p.locator('dialog textarea').fill('Не отвечает');await p.locator('dialog .btn').click();await as('oper');await go('case',await E(()=>__p.DB.tickets.at(-1).id));await p.locator('#app textarea').first().fill('Нарушены правила');await p.locator('[data-a^="op:limit"]').click();ok(await E(()=>!!__p.DB.companies.find(c=>c.id==='chuy').limited),'ограничение');await as('u_chuy');await go('verify');await has('Нарушены правила');await c('sheet:appeal');await p.locator('dialog textarea').fill('Просим пересмотреть');await p.locator('dialog .btn').click();await as('ivan');await go('market');await no('Чүй Пак','ограниченная компания скрыта');
  await as('oper');await go('case',await E(()=>__p.DB.tickets.filter(t=>t.type==='appeal').at(-1).id));await p.locator('#app textarea').first().fill('Снято');await p.locator('[data-a^="op:aok"]').click();ok(!(await E(()=>__p.DB.companies.find(c=>c.id==='chuy').limited)),'обжалование сняло ограничение');
  await as('ivan');await go('account');await A(p,'exit');await has(/Войти|Вход/);
+},
+async s10(){ // «О Platforma»: ноутбук, один объём на все разделы, автопоказ, демо не меняется
+ const V_=async()=>(await p.locator('#scView').innerText()).replace(/\u00a0/g,' '),see=async(s,m)=>ok((await V_()).includes(s),`${m}: ожидали «${s}», видно «${(await V_()).slice(0,160)}»`);
+ await A(p,'menu');await c('go:about');await has('Весь бизнес в одном месте');await has('Platforma объединяет оптовый рынок');await has('Кому подходит');
+ await see('48 500 сом','старт');await c('scQty:10');await see('58 200 сом','60 кг');
+ for(const[i,x]of[[1,'60 кг'],[2,'58 200 сом'],[3,'Отгрузить 60 кг'],[4,'40 кг'],[5,'1 598 200 сом'],[6,'Концепция']]){await c('sc:'+i);await see(x,'раздел '+i);ok(await p.locator(`[data-a="sc:${i}"]`).getAttribute('aria-pressed')==='true','выбран '+i)}
+ await A(p,'lang','en');await see('60 kg','язык сохраняет шаг и объём');await A(p,'lang','ru');
+ await c('sc:0');await p.keyboard.press('ArrowRight');await see('Новый контакт','клавиатура');
+ await c('sc:0');for(let i=0;i<9;i++)await A(p,'scQty',10);await see('100 кг','верхний предел');ok(await p.locator('[data-a="scQty:10"]').isDisabled(),'больше 100 нельзя');await c('sc:4');await see('0 кг','остаток не уходит в минус');
+ await p.clock.install();await c('sc:0');await c('scPlay');await has('Пауза');await p.clock.runFor(4400);await see('Новый контакт','автопоказ');await c('scPlay');await p.clock.runFor(9000);await see('Новый контакт','пауза');
+ await c('scPlay');await p.clock.runFor(40000);await see('Концепция','один проход');await has('Ещё раз');
+ const o=await O('o1048');ok(o.lines[0].qty===50,'заказ 1048 в демо не изменился');
+ await c('demoStart');await has('1 540 000 сом');await A(p,'back');await p.waitForTimeout(400);await has('Весь бизнес в одном месте');
+},
+async s11(){ // кнопки «Демо» нет, сделка проходится кнопками на самих экранах
+ ok(!await p.locator('#demoBtn,[data-a="demo"]').count(),'нет кнопки «Демо»');
+ await go('order','o204');await c('ordOk:o204');await c('as:u_bpak');await has('Вы смотрите как');await c('ship:o204');ok((await O('o204')).ev.length===1,'отгружено');
+ await c('as:ivan');await has('Ала-Тоо Трейд');ok(!await p.locator('[data-a="ship:o204"]').count(),'покупатель не отгружает');
+ await A(p,'menu');await c('sheet:reset');await c('reset');ok((await O('o204')).ev.length===0,'исходные данные вернулись');await has('Кош келиңиздер');
 }
 };
 await PARTS[process.argv[2]]().catch(async e=>{ok(0,process.argv[2]+' остановка: '+e.message.split('\n').slice(0,3).join(' ')+' '+(e.stack.match(/scen.mjs:\d+:\d+/)||''));await p.screenshot({path:`/tmp/sh/err-${process.argv[2]}.png`})});await done();

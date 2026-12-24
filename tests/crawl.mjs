@@ -1,6 +1,8 @@
 import {open,ok,done,A} from './lib.mjs';import fs from 'fs';fs.mkdirSync('/tmp/sh',{recursive:true});
 const audit=p=>p.evaluate(()=>{const r=[];const W=document.documentElement.clientWidth;
- for(const e of document.querySelectorAll('button,th,td,dt,dd,.row>*'))if(e.scrollWidth>e.clientWidth+1&&e.clientWidth&&!e.querySelector('.sr')&&!e.matches('.door')&&!getComputedStyle(e).overflowX.match(/auto|scroll/)&&getComputedStyle(e).textOverflow!=='ellipsis'&&!e.closest('.ellip'))r.push('overflow '+e.textContent.trim().slice(0,20));
+ for(const e of document.querySelectorAll('button,th,td,dt,dd,.row>*'))if(e.scrollWidth>e.clientWidth+1&&e.clientWidth&&!e.querySelector('.sr')&&!e.matches('.door')&&!getComputedStyle(e).overflowX.match(/auto|scroll/)&&getComputedStyle(e).textOverflow!=='ellipsis'&&!e.closest('.ellip')&&!e.matches('.sc-node'))r.push('overflow '+e.textContent.trim().slice(0,20));
+ /* У кнопок ноутбука линия выходит наружу, поэтому сверяем саму надпись */
+ for(const e of document.querySelectorAll('.sc-node'))if(e.lastElementChild.getBoundingClientRect().right>e.getBoundingClientRect().right-4)r.push('overflow '+e.textContent);
  for(const e of document.querySelectorAll(".card table:not(.wide3),.card dl"))if(e.getBoundingClientRect().right>e.closest('.card').getBoundingClientRect().right-15)r.push('card overflow');
  if(document.documentElement.scrollWidth>W)r.push('hscroll '+document.documentElement.scrollWidth);
  const rootEl=document.querySelector('dialog[open]')||document.querySelector('#app');
@@ -14,8 +16,8 @@ const audit=p=>p.evaluate(()=>{const r=[];const W=document.documentElement.clien
 /* Обход: из каждого экрана собираем все кнопки, открываем все экраны, вкладки и окна. node crawl.mjs роль ширина язык */
 const[,,actor,W,l]=process.argv,H={1440:900,1366:768,390:844,320:640,768:1024}[W];
 const p=await open(+W,H,l);if(actor!=='ivan')await A(p,'as',actor);
-const seen=new Set(),cnt={},queue=['go:home','go:market','go:compare','go:biz','go:chats','go:notes','go:account','go:customize','sheet:menu','sheet:demo','sheet:route','sheet:cover','sheet:langs'];if(actor==='oper')queue.push('go:oper');
-if(actor==='ivan')queue.unshift('go:welcome','go:intro','go:auth','go:onb','go:join','go:future');
+const seen=new Set(),cnt={},queue=['go:home','go:market','go:compare','go:biz','go:chats','go:notes','go:account','go:customize','sheet:menu','sheet:reset','sheet:langs'];if(actor==='oper')queue.push('go:oper');
+if(actor==='ivan')queue.unshift('go:welcome','go:intro','go:auth','go:onb','go:join','go:future','go:about');
 const base=await p.evaluate(()=>JSON.stringify({S:__p.S,DB:__p.DB}));
 let n=0;const shots=process.env.SHOTS;
 for(let i=0;i<queue.length;i++){const step=queue[i],[host,act]=step.includes(' > ')?step.split(' > '):[null,step];
